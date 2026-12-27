@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "scope": "Offers someone in Indiana can open, plus nationwide ones.",
  "deals": [
   {
@@ -39,13 +39,13 @@
   {
    "id": "seed_02",
    "institution": "Alliant",
-   "bonus": 200,
+   "bonus": 100,
    "directDepositTotal": 500,
    "nbDeposits": 1,
-   "daysToCompleteReq": 45,
+   "daysToCompleteReq": 30,
    "minBalance": 1000,
    "keepOpenDays": 0,
-   "additionalRequirements": "Open through Rakuten (paid as Rakuten cash back). New Alliant members only. $500+ opening deposit; one $500+ employer or government direct deposit within 30 days of clicking the Rakuten link; 5 debit purchases of $10+ (totaling $50+) within 45 days; $1,000 balance on day 45.",
+   "additionalRequirements": "Open High-Rate Checking through Rakuten (paid as Rakuten cash back). New Alliant members only. $500+ opening deposit; one $500+ employer or government direct deposit within 30 days of clicking the Rakuten link; 5 debit purchases of $10+ within 45 days; $1,000 balance on day 45.",
    "avoidFees": "No monthly fee (High-Rate Checking)",
    "bonusTiming": "Rakuten cash back, within 45 days per Rakuten",
    "fee": {
@@ -57,18 +57,21 @@
    },
    "reopenRule": "once",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
-   "needsVerification": true,
    "source": {
-    "doc": "https://rakuten.com/shop/alliantcreditunionchecking",
-    "bank": "https://www.alliantcreditunion.org/bank/high-yield-checking-account",
-    "read": "2026-12-05",
+    "doc": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "bank": "https://www.rakuten.com/shop/alliantcreditunionchecking",
+    "read": "2026-12-27",
     "quotes": {
-     "reopenRule": "Cash Back is only available for new Alliant members (one Cash Back offer per account)"
+     "reopenRule": "Cash Back is only available for new Alliant members (one Cash Back offer per account) who click through the Rakuten link and apply for, and open, one new Alliant Credit Union Checking account.",
+     "bonus": "$100 Cash Back",
+     "directDepositTotal": "Complete a subsequent Direct Deposit in the amount of $500.00+ into the new Alliant Checking account within 30 days of clicking the Rakuten link.",
+     "minBalance": "Your Alliant Checking Account must be open and in good standing and have a minimum balance of $1,000 on the 45th day after account opening."
     }
    },
-   "notes": "The bonus is on Rakuten, not Alliant's own page. An older 2024 version barred anyone who closed an Alliant membership within 180 days. Anyone can join Alliant. No early closing fee."
+   "notes": "The bonus is on Rakuten, not Alliant's own page. Rakuten's amount moves: $200 earlier in December 2026, $100 when last read, so check it before you click. Rakuten allows one Alliant offer per new member, this or the Jumbo Checking one. Anyone can join Alliant.",
+   "checked": "2026-12-27"
   },
   {
    "id": "seed_03",
@@ -452,16 +455,22 @@
    "minBalDays": 83,
    "keepOpenDays": 180,
    "additionalRequirements": "Prosper Plus Checking with promo code FMBSEM26 (open 7/29 to 12/31/26): $300 for one $500+ direct deposit within 90 days, plus $300 for a $15,000 minimum daily balance from day 8 to day 90. IN, MI, OH, IL. Not if you had First Merchants checking in the last 24 months.",
-   "avoidFees": "one $1,500 direct deposit a month or $20,000 combined balances",
+   "avoidFees": "one $1,500+ direct deposit a month or $20,000 in combined deposit balances",
    "bonusTiming": "About 180 days",
    "fee": {
     "monthly": 25,
     "graceMonths": 0,
     "avoid": [
      {
+      "type": "deposit",
+      "kind": "single",
+      "amount": 1500
+     },
+     {
       "type": "balance",
-      "amount": 1500,
-      "kind": "daily"
+      "kind": "daily",
+      "amount": 20000,
+      "combined": true
      }
     ],
     "earlyCloseFee": 50,
@@ -469,7 +478,7 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 24,
    "churnable": false,
    "states": [
@@ -482,12 +491,13 @@
    "needsVerification": true,
    "source": {
     "bank": "https://www.firstmerchants.com/personal/banking/checking-accounts/prosper-plus-checking",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "reopenRule": "have not had a First Merchants checking account in the previous 24 months"
     }
    },
-   "notes": "First Merchants' own page shows no bonus. Terms are from Money's My Life and The Bonus Stack (11/13/26). A separate $600 version is for Michigan only. The $50 closing fee is from Doctor of Credit's post on the Michigan version."
+   "notes": "First Merchants' own page shows no bonus. Terms are from Money's My Life and The Bonus Stack (11/13/26). A separate $600 version is for Michigan only. The $50 closing fee is from Doctor of Credit's post on the Michigan version.",
+   "checked": "2026-12-27"
   },
   {
    "id": "seed_15",
@@ -551,7 +561,7 @@
      "reopenRule": "Referred member must not have had a previous membership at GRFCU to qualify."
     }
    },
-   "notes": "Only for people referred by a current member. Anyone in the U.S. can join through the free American Consumer Council. The $25 fee for closing within 90 days is from bonus trackers; Great River's own fee schedule wasn't found."
+   "notes": "Only for people referred by a current member. Anyone in the U.S. can join through the free American Consumer Council. The $25 fee for closing within 90 days is from bonus trackers. Great River's site was down when tried on 12/27/26."
   },
   {
    "id": "seed_17",
@@ -701,17 +711,18 @@
     "earlyCloseDays": 0
    },
    "reopenRule": "once",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "needsVerification": true,
    "source": {
     "bank": "https://www.langleyfcu.org/get-rewarded",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "keepOpenDays": "keep the account open and in good standing through the reward payout date"
     }
    },
-   "notes": "The terms say it's for people who got the mailer or email. Langley is a Virginia credit union. A Doctor of Credit reader says joining from another state works, but Langley's page doesn't say."
+   "notes": "Langley's page says the offer is for people who got its mailer or email. It confirms the $300 checking terms and adds up to $250 for a high-yield savings account. Langley is a Virginia credit union; a Doctor of Credit reader says joining from another state works, but Langley's page doesn't say.",
+   "checked": "2026-12-27"
   },
   {
    "id": "seed_20",
@@ -1091,7 +1102,7 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 0,
    "churnable": false,
    "states": [
@@ -1101,12 +1112,13 @@
    "source": {
     "doc": "https://www.doctorofcredit.com/in-in-branch-only-us-1364-federal-credit-union-100-checking-50-bonuses/",
     "bank": "https://www.usfederalcu.org/services/convenience-services/promotions",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "keepOpenDays": "Must have accounts open for 6 months while receiving direct deposit to receive full amount."
     }
    },
-   "notes": "The bank's page doesn't say how much the direct deposit must be, or when the offer ends."
+   "notes": "The bank's page doesn't say how much the direct deposit must be, or when the offer ends.",
+   "checked": "2026-12-27"
   },
   {
    "id": "seed_30",
@@ -1469,16 +1481,16 @@
    "minBalDays": 60,
    "keepOpenDays": 0,
    "additionalRequirements": "Have $4,000 in the account on day 30 and keep it through days 31 to 90 ($750, $1,000 or $1,500 at $25,000, $50,000 or $100,000).",
-   "avoidFees": "No fees with $100 balance",
+   "avoidFees": "$10 a month (Simple or Digital Business Checking), waived with a $100 average balance in Simple or $500 in Digital",
    "bonusTiming": "Within 14 days after day 90",
    "fee": {
-    "monthly": 15,
-    "graceMonths": 3,
+    "monthly": 10,
+    "graceMonths": 0,
     "avoid": [
      {
       "type": "balance",
-      "amount": 100,
-      "kind": "daily"
+      "kind": "average",
+      "amount": 100
      }
     ],
     "earlyCloseFee": 50,
@@ -1486,19 +1498,22 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": true,
    "expires": "2027-02-01",
-   "needsVerification": true,
    "source": {
     "bank": "https://www.bmo.com/en-us/main/business-banking/bank-accounts/bb-checking-offer/",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
-     "reopenRule": "You are not eligible for the business checking cash bonus if you have an existing BMO business checking account or have closed a BMO business checking account within the past 12 months, using the same Taxpayer Identification Number (TIN)/Employer Identification Number (EIN)/Social Security Number (SSN) as the new account."
+     "reopenRule": "You are not eligible for the business checking cash bonus if you have an existing BMO business checking account or have closed a BMO business checking account within the past 12 months, using the same Taxpayer Identification Number (TIN)/Employer Identification Number (EIN)/Social Security Number (SSN) as the new account.",
+     "bonus": "On day 30 after opening the new account, your account balance must be $4,000 or more.",
+     "minBalance": "From Day 31 to Day 90, your account balance must be $4,000 or more and it cannot drop below $4,000 during this period.",
+     "bonusTiming": "The cash bonus you qualify for will be deposited into the new checking account within 14 days of meeting the promotion requirements stated above, approximately Day 104."
     }
    },
-   "notes": "The $400 needs $4,000 on day 30, kept through day 90. The fees are from a May 2026 write-up: $50 for closing within 90 days, and a monthly fee waived for the first 3 months. BMO's page doesn't confirm them."
+   "notes": "The $400 needs $4,000 on day 30, kept through day 90. A dip pays the lowest tier the balance drops to. The fee listed is for Simple Business Checking; Premium is $15 a month ($1,500 average waives it) and Elite $25. The $50 for closing within 90 days is from a May 2026 write-up, not BMO's page. One bonus per business.",
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r54",
@@ -1521,7 +1536,7 @@
    },
    "reopenRule": "once",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "states": [
     "MI",
@@ -1532,12 +1547,13 @@
    "source": {
     "doc": "https://www.doctorofcredit.com/mi-in-oh-in-branch-flagstar-bank-500-business-checking-bonus/",
     "bank": "https://www.flagstar.com/small-business/bank/business-checking.html",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "reopenRule": "This offer is limited to one bonus per customer."
     }
    },
-   "notes": "In branch, and it asks for more business documents than most. Only Doctor of Credit lists it. Close within 180 days and you repay the $500 plus a closing fee it doesn't state."
+   "notes": "Flagstar's own page shows no bonus; only Doctor of Credit lists it, so ask a branch first. Standard Business Checking has no monthly fee. Close within 180 days and you repay the $500 plus a closing fee it doesn't state.",
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r61",
@@ -1625,20 +1641,21 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 0,
    "churnable": false,
    "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/in-indiana-members-credit-union-200-checking-bonus/",
     "bank": "https://www.imcu.com/special-member-offer",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "keepOpenDays": "Account must remain open at least 1 year or bonus will be debited at closing.",
      "additionalRequirements": "Must be an IMCU member with an active Health Savings Account (HSA)."
     }
    },
-   "notes": "Only for members who already have an active IMCU health savings account. The page gives two end dates, 9/30/26 and 2/28/27. The bonus is taken back if the account closes within a year."
+   "notes": "Only for members who already have an active IMCU health savings account. The page gives two end dates, 9/30/26 and 2/28/27. The bonus is taken back if the account closes within a year.",
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r63",
@@ -1735,26 +1752,27 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 0,
    "churnable": false,
    "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/in-only-notre-dame-federal-credit-union-200-checking-bonus/",
     "bank": "https://notredamefcu.com/directdepositoffer",
-    "read": "2026-12-05"
+    "read": "2026-12-27"
    },
-   "notes": "The page asks for $1,000 or more a month in direct deposits but doesn't say for how many months. One month is listed. The bonus is taken back if the account closes within 6 months."
+   "notes": "The page asks for $1,000 or more a month in direct deposits but doesn't say for how many months. One month is listed. The bonus is taken back if the account closes within 6 months.",
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r69",
    "institution": "Novo",
    "business": true,
-   "bonus": 300,
+   "bonus": 50,
    "directDepositTotal": 0,
-   "daysToCompleteReq": 90,
-   "minBalance": 5000,
-   "minBalDays": 95,
+   "daysToCompleteReq": 30,
+   "minBalance": 100,
+   "minBalDays": 30,
    "keepOpenDays": 0,
    "bonusTiming": "Within 30 days after requirements are met",
    "fee": {
@@ -1765,18 +1783,21 @@
     "earlyCloseDays": 0
    },
    "reopenRule": "once",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "expires": "2026-12-31",
-   "needsVerification": true,
    "source": {
     "bank": "https://www.novo.co/legal/novo-promo-code-terms-and-conditions",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
-     "reopenRule": "Each business may receive the Promo Bonus only once even if it opens another Novo Checking account or uses a different Promo Code."
+     "reopenRule": "Each business may receive the Promo Bonus only once, even if it opens another Novo Checking account or uses a different Promo Code.",
+     "bonus": "“Promo Bonus” means a one-time payment of fifty dollars ($50), which Novo will deposit into the Qualified Account within thirty (30) days after all requirements under these terms are met.",
+     "daysToCompleteReq": "Your Balance must reach or exceed the Required Funding Amount no later than thirty (30) days after your Account Opening Date."
     }
    },
-   "notes": "Novo's terms page now shows a $50 offer ($100 kept for 30 days, ends 12/31/26). The terms of the $300 version weren't found."
+   "notes": "Was listed at $300. Novo's own terms, updated 10/8/26, only show this $50 offer, open 10/1/26 to 12/31/26. The code has to come from a partner site and can't be added after you apply.",
+   "additionalRequirements": "Enter a promo code from one of Novo's media partners when you apply. Reach a $100 balance within 30 days of opening, from another bank, and hold it for 30 consecutive days without a dip.",
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r74",
@@ -1877,7 +1898,7 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": false,
    "states": [
@@ -1901,13 +1922,14 @@
    "needsVerification": true,
    "source": {
     "bank": "https://www.regions.com/promo/switch-to-regions-checking",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "reopenRule": "Persons who had a personal Regions checking account within one year prior to new account opening are ineligible",
      "directDepositTotal": "Make $1,000 in total deposits that post to your account within 60 days of account opening."
     }
    },
-   "notes": "Regions' page asks for a personal 10-digit code, so this looks like it's only for people who were invited. Terms are from Doctor of Credit's copy. The $1,000 can come from any source. $25 if closed within 180 days."
+   "notes": "Regions' page asks for a personal 10-digit code, so this is only for people who were invited. Terms are from Doctor of Credit's copy. The $1,000 can come from any source. $25 if closed within 180 days.",
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r78",
@@ -1944,20 +1966,21 @@
     "earlyCloseDays": 180
    },
    "reopenRule": "once",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "states": [
     "IN"
    ],
-   "needsVerification": true,
    "source": {
     "bank": "https://www.starfinancial.com/star300",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "reopenRule": "Limit one offer per household."
     }
    },
-   "notes": "STAR's offer page was gone when last read. One bonus per household. A post on the 2025 version says Indiana only, with a $25 fee for closing within 180 days."
+   "notes": "STAR's offer page is gone and its home page shows no checking bonus. A post on the 2025 version says Indiana only, one bonus per household, with a $25 fee for closing within 180 days.",
+   "ended": true,
+   "checked": "2026-12-27"
   },
   {
    "id": "sheet-offer-r79",
@@ -2574,7 +2597,7 @@
    "nbDeposits": 1,
    "daysToCompleteReq": 34,
    "keepOpenDays": 0,
-   "additionalRequirements": "First-time Chime account holders who open through Chime's offer page after an invitation from Chime. $200 for one qualifying direct deposit of $500+ within 34 days (activate the card within 14 days of it); up to $150 more as 10% back on purchases, capped $50 a month, for 90 days.",
+   "additionalRequirements": "First-time Chime account holders who open through Chime's offer page after an invitation or ad from Chime. $200 for one qualifying direct deposit of $500+ within 34 days (activate a card within 14 days of it); up to $150 more as 10% back on purchases, capped at $50 a month, for 90 days. Bank transfers and one-time deposits such as tax refunds don't count.",
    "bonusTiming": "Within 7 days of the qualifying direct deposit",
    "fee": {
     "monthly": 0,
@@ -2584,15 +2607,20 @@
     "earlyCloseDays": 0
    },
    "reopenRule": "once",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "expires": "2027-01-31",
-   "needsVerification": true,
    "source": {
-    "bank": "https://www.chime.com/policies/newmemberofferv2",
-    "read": "2026-12-05"
+    "bank": "https://www.chime.com/policies/terms/newmemberofferv2b/",
+    "read": "2026-12-27",
+    "quotes": {
+     "bonus": "If you participate and complete the eligibility requirements for both component parts, you are able to receive up to the maximum total reward of $350.00 under this Offer.",
+     "directDepositTotal": "Receive a single Qualifying Direct Deposit of $500.00 or more into your Account within 34 calendar days of Account opening to be eligible to receive the Direct Deposit Reward.",
+     "bonusTiming": "the Direct Deposit Reward will be transferred to your Account within 7 calendar days after you receive a Qualifying Direct Deposit of $500 or more into your Account."
+    }
    },
-   "notes": "Only for people Chime invites by app, text, email or an ad. The $150 part needs about $1,500 in purchases."
+   "notes": "Only for people Chime invites by app, text, email or an ad, and only while Chime's offer page is up. The $150 part needs about $1,500 in purchases, and a $500+ direct deposit in the 34 days before each one after the first 34 days.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_fourleaf_20261205",
@@ -2684,7 +2712,7 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 0,
    "churnable": false,
    "states": [
@@ -2696,12 +2724,15 @@
    "source": {
     "doc": "https://www.doctorofcredit.com/in-oh-mi-state-bank-yourstatebank-300-checking-bonus/",
     "bank": "https://www.yourstatebank.com/personal/bank/checking",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
-     "reopenRule": "Offer available to individuals without an existing checking account at State Bank."
+     "reopenRule": "Offer available to individuals without an existing checking account at State Bank.",
+     "fee.monthly": "We'll waive the $8 monthly service fee when you maintain a minimum daily balance of $500* or use three of these free services each month:",
+     "fee.earlyCloseFee": "A $25.00 fee applies if a checking account is closed within 180 days of opening."
     }
    },
-   "notes": "State Bank's own page shows no terms, so these are Doctor of Credit's. One direct deposit of any amount counts, so $100 is listed. $25 for closing within 180 days."
+   "notes": "State Bank's own page shows no offer, so the bonus terms are Doctor of Credit's; the $8 fee, its waivers and the $25 for closing within 180 days are on the bank's page. One direct deposit of any amount counts, so $100 is listed.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_inova_20261205",
@@ -2762,13 +2793,18 @@
     "IN"
    ],
    "expires": "2026-12-31",
-   "needsVerification": true,
    "source": {
     "doc": "https://www.creditdonkey.com/promotions/purdue-federal-credit-union/?offer=144130",
     "bank": "https://www.purduefed.com/crown-point-welcome/checking-bonus-promo",
-    "read": "2026-12-05"
+    "read": "2026-12-27",
+    "quotes": {
+     "bonus": "$400 bonus offer valid January 1, 2026 to December 31, 2026 for accounts opened with a Lake or Porter County, Indiana zip code, or those who meet other qualifiers for membership through LaPorte County, Indiana.",
+     "directDepositTotal": "Direct Deposit is defined as an aggregate of $4,000 or more in ACH deposits within 120 days of account opening.",
+     "bonusTiming": "Bonus will be deposited into checking account within 10 business days after all conditions have been met."
+    }
    },
-   "notes": "Only for zip codes in Lake or Porter County, Indiana."
+   "notes": "Only for zip codes in Lake or Porter County, Indiana.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_pnc_business_20261205",
@@ -2900,16 +2936,22 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": true,
    "expires": "2026-12-31",
-   "needsVerification": true,
    "source": {
     "bank": "https://www.firstmerchants.com/switch-mibus",
-    "read": "2026-12-05"
+    "read": "2026-12-27",
+    "quotes": {
+     "bonus": "You can earn $750 when you deposit at least $15,000 within the first 7 calendar days of account opening OR earn $300 when you deposit at least $5,000 within the first 7 calendar days of account opening.",
+     "fee.monthly": "The account must maintain a $5,000 monthly average collected balance or a $20 monthly service fee will apply.",
+     "reopenRule": "Existing business checking customers or those who have closed an FMB business checking account within 12 months of the offer start date (on or after 3/1/26) are not eligible.",
+     "keepOpenDays": "If the account is closed by you or FMB within 6 months of opening, you may be charged up to the full offer amount ($750 or $300) and a $50 early closing fee."
+    }
    },
-   "notes": "The page is aimed at Michigan, but its form lists Indiana and its terms set no state limit. Ask a banker before relying on it."
+   "notes": "The page is written for Michigan and calls it the MICH-BUS Checking Offer, but its form lists Indiana, Michigan and Ohio and its terms set no state limit. A First Merchants banker has to enroll you when you open, so ask before you apply.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_axos_business_20261205",
@@ -3046,7 +3088,7 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": true,
    "states": [
@@ -3054,16 +3096,17 @@
     "IL",
     "WI"
    ],
-   "needsVerification": true,
    "source": {
     "doc": "https://www.creditdonkey.com/promotions/cibm-bank/?offer=145687",
     "bank": "https://www.cibmbank.com/basicbusiness.html",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
      "reopenRule": "Offer not available for existing CIBM Bank business checking account holders … those who have closed a CIBM Bank business checking account within the past 12 months"
     }
    },
-   "notes": "CIBM's own offer page is gone and its business checking page shows no bonus. Only CreditDonkey lists it. $25 for closing within 6 months, from an earlier version."
+   "notes": "CIBM's offer page is gone and its business checking page shows no bonus. The $7.50 fee and the $500 minimum are on its page. $25 for closing within 6 months, from an earlier version.",
+   "ended": true,
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_onepay_20261205",
@@ -3085,13 +3128,17 @@
    "reopenRule": "once",
    "churnable": false,
    "expires": "2027-01-05",
-   "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/one-finance-review-get-up-to-3-apy-with-direct-deposits-25-signup-offer",
     "bank": "https://static.one.app/terms-and-conditions/t/a574fffd/OnePayReferAFriendFullTerms12126.html",
-    "read": "2026-12-05"
+    "read": "2026-12-27",
+    "quotes": {
+     "daysToCompleteReq": "Direct Deposits $500 or more in a calendar month within forty-five days of account opening.",
+     "reopenRule": "To be considered a newly referred customer you must not have previously opened a OnePay deposit account."
+    }
    },
-   "notes": "Needs a referral link from a current OnePay customer. The person referring gets $200."
+   "notes": "Needs a referral link from a current OnePay customer. The person referring gets $200. OnePay says it may give some customers' links a different bonus, so check the one your link shows. Paid as OnePay Points.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_commerce_bank_20261212",
@@ -3101,8 +3148,8 @@
    "requiresMultipleDeposits": true,
    "nbDeposits": 2,
    "keepOpenDays": 0,
-   "additionalRequirements": "New personal checking (Commerce Free, CommerceRelationship or CommerceInterest) opened by 1/5/27 with the promo code on the bank's page; direct deposits totaling $10,000+ a month for 2+ consecutive months by 4/5/27. Zelle and person-to-person payments don't count. Not for anyone with a Commerce checking account or bonus in the past 12 months; one per household. Doctor of Credit lists MO, KS, IL, OK and CO only.",
-   "avoidFees": "Commerce Free has no monthly fee (Doctor of Credit)",
+   "additionalRequirements": "New personal checking (Commerce Free, Commerce Relationship or Commerce Interest) opened by 1/5/27 with the promo code on the bank's page; direct deposits (paycheck, pension or government benefits) totaling $10,000+ a month for 2 consecutive months by 4/5/27. Zelle and person-to-person payments don't count. Not for anyone with a Commerce checking account or bonus in the past 12 months; one per household.",
+   "avoidFees": "Commerce Free has no monthly fee",
    "fee": {
     "monthly": 0,
     "graceMonths": 0,
@@ -3110,7 +3157,7 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "paid",
-   "reopenChecked": "2026-12-12",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": true,
    "states": [
@@ -3121,18 +3168,21 @@
     "CO"
    ],
    "expires": "2027-01-05",
-   "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-1000-checking-bonus/",
     "bank": "https://www.commercebank.com/personal/2026/W5/1000checking",
-    "read": "2026-12-12",
+    "read": "2026-12-27",
     "quotes": {
      "bonus": "Get a $1,000 bonus",
      "expires": "Hurry! Offer ends January 5, 2027.",
-     "directDepositTotal": "Set up direct deposits, totaling $10,000+ per month for 2+ consecutive months by April 5, 2027."
+     "directDepositTotal": "Set up direct deposits, totaling $10,000+ per month for 2+ consecutive months by April 5, 2027.",
+     "reopenRule": "To be eligible, recipients must not have owned a Commerce Bank checking account or received a previous checking bonus from us in the last 12 months prior to account opening.",
+     "bonusTiming": "If you have completed all the above requirements and your account remains open, your bonus will be paid on or before May 3, 2027, by crediting your new Commerce personal checking account."
     }
    },
-   "notes": "The states and fine print are from Doctor of Credit. The bank's page confirms the bonus, the deposits and the dates. Use the promo code on the bank's page."
+   "notes": "The states are from Doctor of Credit; the bank's page doesn't list them. Commerce Interest is $12 a month and Commerce Relationship $22, each free for the first 60 days and waivable. Use the promo code on the bank's page.",
+   "bonusTiming": "On or before 5/3/27",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_transcend_credit_union_20261212",
@@ -3147,7 +3197,7 @@
     "graceMonths": 0,
     "avoid": []
    },
-   "reopenChecked": "2026-12-12",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "states": [
     "KY"
@@ -3155,9 +3205,13 @@
    "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/ky-only-transcend-credit-union-200-checking-bonus/",
-    "read": "2026-12-12"
+    "read": "2026-12-27",
+    "quotes": {
+     "keepOpenDays": "New account must remain open 180 days."
+    }
    },
-   "notes": "Terms unconfirmed. Doctor of Credit's title says $250 but its fine print conflicts, and the credit union's own offer page wasn't found. Membership is by Kentucky counties."
+   "notes": "Doctor of Credit says it's $250 since 12/11/26 and needs a direct deposit, but no page of the credit union shows that. Its April 2026 newsletter shows $150 for people a member refers, for 20 debit card purchases or $500 in direct deposits within 90 days. Membership is by Kentucky counties.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_airwallex_20261212",
@@ -3169,22 +3223,27 @@
    "daysToCompleteReq": 30,
    "minBalance": 200,
    "minBalDays": 30,
-   "additionalRequirements": "Business account opened through Finder's link (paid by Finder as a $300 digital Visa gift card). Pass identity check by 1/8/27; deposit $1,000+ total within 30 days of approval; keep $200+ for 30 consecutive days; keep the account open and in good standing until 4/30/27. Needs a business email address (not Gmail or Yahoo), a US-registered business, and the same email on Finder and Airwallex. New Airwallex customers only; one per business and per Finder member. Airwallex adds its own $100 credit for a currency conversion and an eligible transaction, under terms I didn't read.",
+   "additionalRequirements": "Business account opened through Finder's link while signed in to Finder (paid by Finder as a $300 digital Visa gift card). Pass the identity check by 1/8/27; deposit $1,000+ total within 30 days of approval; keep $200+ for 30 consecutive days; keep the account open and in good standing until 4/30/27. Needs a business email address (not Gmail or Yahoo), a US-registered business, and the same name and email on Finder and Airwallex. New Airwallex customers only; one per business and per Finder member.",
    "bonusTiming": "Finder checks eligibility 3/31/27 and issues rewards by 4/30/27",
    "fee": {
     "avoid": []
    },
    "reopenRule": "once",
-   "reopenChecked": "2026-12-12",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "expires": "2027-01-08",
-   "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/airwallex-sign-up-get-250-via-shopback-after-first-transaction-global-business-banking-platform/",
     "bank": "https://www.finder.com/banking/finder-x-airwallex-reward-offer",
-    "read": "2026-12-12"
+    "read": "2026-12-27",
+    "quotes": {
+     "bonus": "The $300 reward will be issued as a digital Visa gift card distributed by Tremendous to the Business Email Address associated with your Finder Member account.",
+     "minBalance": "Maintain an active account balance of at least $200 for 30 consecutive calendar days.",
+     "bonusTiming": "If all requirements are met, your $300 digital Visa gift card will be issued on or before Friday, April 30, 2027 (the Fulfillment Date)."
+    }
    },
-   "notes": "Paid by Finder, not Airwallex. Finder's page says $300 in its terms but $400 on a button. Airwallex is a business payments account that keeps funds at partner banks."
+   "notes": "Paid by Finder, not Airwallex. Airwallex adds its own $100 credit through the same link: account activated by 1/31/27, then within 30 days add $1,000, convert one currency into another, and do one more thing it lists, such as a purchase on an Airwallex card. The gift card must be activated within 12 months and lasts at least 6 months after that. Airwallex is a business payments account that keeps funds at partner banks.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_penfed_20261219",
@@ -3223,18 +3282,19 @@
     "avoid": []
    },
    "reopenRule": "once",
-   "reopenChecked": "2026-12-19",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/ca-compass-community-credit-union-500-business-checking-bonus/",
     "bank": "https://compassccu.org/promotion/new-business-account/",
-    "read": "2026-12-19",
+    "read": "2026-12-27",
     "quotes": {
      "bonus": "Compass will match your opening checking account deposit up to $500."
     }
    },
-   "notes": "A California credit union. Forever Humboldt may let anyone join, but Compass's page gives no details. It doesn't say whether the $500 has to stay until day 91."
+   "notes": "A California credit union. Forever Humboldt may let anyone join, but Compass's page gives no details. It doesn't say whether the $500 has to stay until day 91.",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_centra_20261226",
@@ -3246,25 +3306,62 @@
    "daysToCompleteReq": 120,
    "additionalRequirements": "Promo code SWITCH450 at opening; Cashback Checking or High Interest Checking. ACH direct deposits (employer, pension or government) of $1,000+ each month for 3 consecutive 30-day months from opening; 30 debit card transactions (ATM withdrawals don't count); eStatements on all accounts. All within 120 days. Open by 12/31/26. One bonus per household (same address), and no Centra checking already in the household. Membership: live or work, or have immediate family who do, in the Indiana and Kentucky counties Centra lists.",
    "avoidFees": "No monthly fee",
-   "bonusTiming": "Deposited to the Member Loyalty Account around the 5th of the month after the qualifying period (Doctor of Credit's reading of the terms)",
+   "bonusTiming": "To the Member Loyalty Account around the 5th of the month after the qualifying period",
    "fee": {
     "monthly": 0,
     "graceMonths": 0,
     "avoid": []
    },
-   "reopenChecked": "2026-12-26",
+   "reopenChecked": "2026-12-27",
    "churnable": false,
    "states": [
     "IN",
     "KY"
    ],
    "expires": "2026-12-31",
-   "needsVerification": true,
    "source": {
     "doc": "https://www.doctorofcredit.com/in-ky-centra-credit-union-450-checking-bonus/",
-    "read": "2026-12-26"
+    "read": "2026-12-27",
+    "bank": "https://www.centra.org/switch450/",
+    "quotes": {
+     "bonus": "Get $450 in FOUR easy steps!",
+     "directDepositTotal": "Set up direct deposit and receive at least $1,000 in direct deposits each month for three consecutive months.",
+     "daysToCompleteReq": "The account must be opened by December 31, 2026, and you will have 120 days from the date you open your checking account to complete qualifying activities.",
+     "bonusTiming": "If the checking account remains open and in good standing, the earned bonus will be deposited into your Member Loyalty Account on or around the 5th day of the month following the completion of the qualifying period."
+    }
    },
-   "notes": "Centra has no public page for this code, so the terms are from Doctor of Credit. Centra may limit each household to one account bonus a year. The early closing fee is unknown."
+   "notes": "Months are 30-day periods counted from the day you open. Centra may limit each household to one account bonus a calendar year. No monthly fee is from Doctor of Credit. The early closing fee is unknown.",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "doc_alliant_jumbo_20261227",
+   "institution": "Alliant",
+   "bonus": 350,
+   "directDepositTotal": 9500,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Open Jumbo High-Rate Checking through Rakuten (paid as Rakuten cash back). New Alliant members only. $500+ opening deposit; employer or government direct deposits totaling $9,500+ within 60 days; 5 debit purchases of $10+ within 45 days.",
+   "avoidFees": "No monthly fee",
+   "bonusTiming": "Rakuten cash back, within 45 days per Rakuten",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-27",
+   "churnable": false,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+    "bank": "https://www.rakuten.com/shop/alliantjumbohighratechecking",
+    "read": "2026-12-27",
+    "quotes": {
+     "bonus": "$350 Cash Back",
+     "directDepositTotal": "Complete subsequent Direct Deposits totaling at least $9,500 into the new Alliant Jumbo High-Rate Checking account within 60 days of account opening.",
+     "reopenRule": "Only one Rakuten offer applies per new membership - can not stack with other offers."
+    }
+   },
+   "notes": "The bonus is on Rakuten, not Alliant's own page, and its amount moves: Doctor of Credit saw $400 earlier in December 2026. Rakuten allows one Alliant offer per new member, this or the High-Rate Checking one. Anyone can join Alliant."
   }
  ]
 }
