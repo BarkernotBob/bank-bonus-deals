@@ -7,7 +7,7 @@ The public list of bank bonus deals. `deals.json` is the product: every copy of 
 - To update the deals, follow `ROUTINE.md`. Run it from the claude.ai Routine, not from a session that can see private files.
 - Fields and limits: `tools/check_deals.py`. A new field needs a change there and in the app, in its own pull request.
 - A deal is never removed. Mark it `"ended": true`.
-- A `deal-scrape-<date>` branch that changes only `deals.json` merges and publishes itself (`land.yml`). Everything else is an
+- A `deal-scrape-<date>` branch that changes only `deals.json` merges and publishes itself (`land.yml`, which starts once Checks passes). Everything else is an
   ordinary pull request.
 - Never use a self-hosted runner here, and never check out or run a pull request's code in `land.yml`.
 

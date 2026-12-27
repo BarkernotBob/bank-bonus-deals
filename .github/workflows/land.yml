@@ -1,12 +1,13 @@
 name: Land the deal scrape
 
 # The scrape's pull request merges itself, then the list is published.
-# pull_request_target runs this file and the check as they are on main, so an
-# update can't change what decides about it. The update is only ever read as
-# data: never check out or run anything from its branch here.
+# This starts when Checks has passed and always runs as it is on main, with
+# main's check, so an update can't change what decides about it. The update is
+# only ever read as data: never check out or run anything from its branch here.
 on:
-  pull_request_target:
-    types: [opened, reopened, synchronize]
+  workflow_run:
+    workflows: [Checks]
+    types: [completed]
 
 permissions: {}
 
@@ -17,9 +18,10 @@ concurrency:
 jobs:
   land:
     if: >-
-      github.event.pull_request.head.repo.full_name == github.repository &&
-      startsWith(github.event.pull_request.head.ref, 'deal-scrape-20') &&
-      github.event.pull_request.base.ref == 'main'
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'deal-scrape-20')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -31,9 +33,9 @@ jobs:
           ref: main
       - env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.pull_request.number }}
-          SHA: ${{ github.event.pull_request.head.sha }}
-        run: tools/land.sh "$PR" "$SHA"
+          BRANCH: ${{ github.event.workflow_run.head_branch }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: tools/land.sh "$BRANCH" "$SHA"
 
   # A merge made by a workflow doesn't start another one, so publish here.
   publish:
