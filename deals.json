@@ -1153,9 +1153,14 @@
     "graceMonths": 0,
     "avoid": [
      {
+      "type": "deposit",
+      "kind": "total",
+      "amount": 500
+     },
+     {
       "type": "balance",
-      "amount": 500,
-      "kind": "daily"
+      "kind": "daily",
+      "amount": 1500
      }
     ],
     "earlyCloseFee": 0,
