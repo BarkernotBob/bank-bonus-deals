@@ -277,30 +277,9 @@
    "id": "pinnacle",
    "title": "[TN only] Pinnacle Financial Partners $200 Mastercard Checking Bonus",
    "url": "https://www.doctorofcredit.com/tn-only-pinnacle-financial-partners-200-mastercard-checking-bonus/",
-   "action": [
-    "skip",
-    "add"
-   ],
+   "action": "skip",
    "skipReason": "not open in Indiana",
-   "why": "Read 12/27/26: open to 1/31/27 on Pinnacle's Titans page. The post presumes Tennessee only; the bank has no branch in Indiana, opens accounts online and names no states, so skipping it or keeping it flagged are both fine.",
-   "offers": [
-    {
-     "institution": "Pinnacle Financial Partners",
-     "bonus": 200,
-     "directDepositTotal": 1000,
-     "minBalance": null,
-     "minBalDays": null,
-     "daysToCompleteReq": 90,
-     "states": "*",
-     "fee": {
-      "monthly": 8,
-      "earlyCloseFee": "*",
-      "earlyCloseDays": "*"
-     },
-     "expires": "2027-01-31",
-     "needsVerification": true
-    }
-   ]
+   "why": "Read 12/27/26: open to 1/31/27 on Pinnacle's Titans page. The title says Tennessee only, the bank has no branch in Indiana and its page doesn't say Indiana can open it."
   },
   {
    "id": "zing",

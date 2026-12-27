@@ -209,7 +209,7 @@
    "directDepositTotal": 0,
    "minBalance": 2500,
    "minBalDays": 30,
-   "keepOpenDays": 0,
+   "keepOpenDays": 90,
    "additionalRequirements": "Initiate Business Checking. Deposit new money so the balance on day 30 is $2,500 ($550 for $10k, $825 for $25k), keep it through day 60, and make 5 qualifying transactions.",
    "avoidFees": "$2,000 daily balance",
    "bonusTiming": "Within 30 days after day 60",

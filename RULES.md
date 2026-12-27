@@ -39,8 +39,11 @@ Skip:
   listed employer, or a family member already at the bank doesn't count.
   Skip it otherwise (reason: not open in Indiana). If the membership page
   can't be read or doesn't settle it, keep the post with `needsVerification:
-  true` and say why. A bank has no membership page: look for the states it
-  opens accounts in, or an in-branch rule, and treat silence the same way.
+  true` and say why. That's for credit unions. A bank has
+  no membership page: when the title limits its offer to places outside
+  Indiana, skip it unless the bank's own page says Indiana or any state can
+  open it. Silence means skip. An in-branch offer with no branch in Indiana
+  is a skip too.
 
 Write down each skipped post's title and the reason, for the pull request.
 
@@ -128,7 +131,7 @@ and refuses any other. Leave out a field that has no value.
 | `bonus` | Dollars for the tier you picked, all stacking parts included. |
 | `directDepositTotal` | Total direct deposit dollars that tier needs. For a monthly direct deposit, the monthly amount times the months the bank requires it (for example $1,000 a month for 6 months is `6000`); if the page doesn't say how many months, use one month's amount and flag it. `0` when no direct deposit is needed. Empty when it's needed but no amount is given. |
 | `requiresMultipleDeposits`, `nbDeposits` | `true` and the count when the terms ask for more than one deposit. "Recurring" with no count: leave both out, and don't flag it for that. |
-| `minBalance`, `minBalDays` | A balance you must keep, and for how many days. Count the days from the last day you're allowed to make the deposit to the end of the hold, which is the shortest time the money is tied up (deposit by day 30, keep through day 60: `30`). A balance checked on one day only is `1`. When the terms ask for a total of deposits from any source, with nothing to keep, put the total in `minBalance` with `minBalDays` `1`: it's the money someone needs on hand. Direct deposits never go here. Empty when there's none. |
+| `minBalance`, `minBalDays` | A balance you must keep, and for how many days. Count the days from the last day you're allowed to make the deposit to the end of the hold, which is the shortest time the money is tied up (deposit by day 30, keep through day 60: `30`). A balance checked on one day only is `1`. When the terms ask for a total of deposits from any source, with nothing to keep, put the total in `minBalance` with `minBalDays` `1`: it's the money someone needs on hand. Direct deposits and the opening deposit never go here. Empty when there's none. |
 | `daysToCompleteReq` | Days from opening to finish the deposit or direct deposit requirement. Put other deadlines (debit purchases, a balance check) in `additionalRequirements`. |
 | `additionalRequirements` | Everything else in one line: debit purchases, e-statements, promo code, branch visit, who's eligible by county or age. |
 | `states` | Two-letter codes of the states it's open in. Empty for nationwide, including when the bank's membership page has a way in open to anyone. |
@@ -187,6 +190,10 @@ Match by bank, by account type (checking or savings) and by personal or
 business.
 
 - Same offer, same terms: leave it alone.
+- The bank's page can't be read: that isn't "same terms". Keep the terms on the
+  list, set `needsVerification: true`, say in `notes` that the page couldn't be
+  read and what the post says, and don't change `checked` or `source.read`. It
+  counts as changed.
 - Same offer, but the bank's page now shows other terms: update it, and list
   the change, old to new, in the pull request.
 - A different offer from the same bank (a new promotion with its own end date
