@@ -1048,24 +1048,41 @@
    "requiresMultipleDeposits": true,
    "nbDeposits": 2,
    "daysToCompleteReq": 90,
-   "minBalance": 1500,
-   "keepOpenDays": 0,
+   "keepOpenDays": 120,
    "additionalRequirements": "U.S. Bank Smartly Checking via the promo page; fund $25 within 60 days; enroll in mobile/online banking within 90 days; 2+ direct deposits totaling $8,000+ within 90 days. Tiers $250 ($2,000-$4,999), $350 ($5,000-$7,999). Not if you had U.S. Bank checking or a checking bonus in the last 12 months.",
-   "avoidFees": "$1,500 monthly DD, $1,500 avg balance, Smartly Visa card, age 13-24 or 65+",
+   "avoidFees": "$1,500 monthly direct deposits, $1,500 average balance, Smartly Visa card, age 13-24 or 65+",
    "bonusTiming": "Within 30 days after all requirements",
    "fee": {
     "monthly": 12,
     "graceMonths": 2,
     "avoid": [
      {
-      "type": "balance",
-      "amount": 1500,
-      "kind": "average"
+      "type": "deposit",
+      "kind": "total",
+      "amount": 1500
      },
      {
-      "type": "deposit",
-      "amount": 1000,
-      "kind": "total"
+      "type": "balance",
+      "kind": "average",
+      "amount": 1500
+     },
+     {
+      "type": "age",
+      "kind": "under",
+      "age": 25
+     },
+     {
+      "type": "age",
+      "kind": "over",
+      "age": 65
+     },
+     {
+      "type": "product",
+      "text": "Owning a U.S. Bank Smartly Visa Signature Card or an eligible U.S. Bank small business checking account"
+     },
+     {
+      "type": "other",
+      "text": "Military, some workplace programs, or a high enough Smart Rewards tier"
      }
     ],
     "earlyCloseFee": 0,
@@ -1073,15 +1090,22 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": true,
    "expires": "2027-06-01",
    "source": {
     "bank": "https://www.usbank.com/splash/checking/2026-q4-digital-checking-offer.html",
-    "read": "2026-12-05"
+    "read": "2026-12-27",
+    "quotes": {
+     "fee.graceMonths": "For newly opened U.S. Bank Smartly Checking accounts, the Monthly Maintenance Fee is waived for the first 2 statement periods from the account open date.",
+     "bonusTiming": "Your statement will show your checking bonus as an adjusted interest credit within 30 days after you have completed required activities.",
+     "keepOpenDays": "Your account must be open and have a positive balance.",
+     "reopenRule": "To be eligible, you or any owner(s) on your new Bank Smartly Checking account cannot have an existing U.S. Bank consumer checking account, had a U.S. Bank consumer checking account in the last 12 months or received other U.S. Bank consumer checking bonus offers within the past 12 months."
+    }
    },
-   "notes": "May not be available outside U.S. Bank's branch area. Doctor of Credit says New York and Florida are excluded. No early closing fee (Doctor of Credit)."
+   "notes": "May not be available outside U.S. Bank's branch area. Doctor of Credit says New York and Florida are excluded. No early closing fee (Doctor of Credit).",
+   "checked": "2026-12-27"
   },
   {
    "id": "seed_29",
