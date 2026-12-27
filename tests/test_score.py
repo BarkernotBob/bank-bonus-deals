@@ -57,6 +57,14 @@ class ScoreTest(unittest.TestCase):
         self.assertIn("alliant: needsVerification", text)
         self.assertIn("keypoint: missing an offer", text)
 
+    def test_no_closing_fee_needs_no_window(self):
+        w = {"fee": {"earlyCloseFee": 0, "earlyCloseDays": None}}
+        for days in (0, None):
+            self.assertEqual(score.compare(w, {"fee": {"earlyCloseFee": 0, "earlyCloseDays": days}})[2], [])
+        self.assertTrue(score.compare(w, {"fee": {"earlyCloseFee": 0, "earlyCloseDays": 90}})[2])
+        w = {"fee": {"earlyCloseFee": 25, "earlyCloseDays": 90}}
+        self.assertTrue(score.compare(w, {"fee": {"earlyCloseFee": 25, "earlyCloseDays": 0}})[2])
+
     def test_names_match_loosely(self):
         self.assertTrue(score.same("institution", "Fifth Third", "Fifth Third Essential Checking"))
         self.assertTrue(score.same("institution", "U.S. Bank", "US Bank"))

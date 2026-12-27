@@ -1,20 +1,20 @@
 {
- "about": "Answers for the deal scrape test set, labeled by hand from each bank's own page. \"*\" means the page is unclear, so any answer is accepted. A list means any of its values is. Don't show this file to the run being tested: give it cases.json and on_file.json. First labeled 11/26/26; refreshed 12/26/26 (offers since ended or listed, business offers, the open list's rules).",
- "today": "2026-12-26",
+ "about": "Answers for the deal scrape test set, labeled by hand from each bank's own page. \"*\" means the page is unclear, so any answer is accepted. A list means any of its values is. Don't show this file to the run being tested: give it cases.json and on_file.json. First labeled 11/26/26; refreshed 12/26/26 (offers since ended or listed, business offers, the open list's rules). Corrected 12/27/26 where a bank's own page, read again by someone who hadn't seen the first blind run, showed the key was wrong: Fifth Third, Netspend, Alliant, Pinnacle, First Commonwealth.",
+ "today": "2026-12-27",
  "cases": [
   {
    "id": "fifth-third",
    "title": "[CA, TX, AL, FL, GA, IL, IN, KY, MI, NC, OH, TN, WV, SC, AZ] Fifth Third $300 + $150 Checking Bonus",
    "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/",
-   "action": "unchanged",
+   "action": "changed",
    "onFile": "offer_1795618439_n4ak",
    "offers": [
     {
      "institution": "Fifth Third",
-     "bonus": 450,
+     "bonus": 300,
      "directDepositTotal": 500,
-     "minBalance": 5000,
-     "minBalDays": 90,
+     "minBalance": null,
+     "minBalDays": null,
      "daysToCompleteReq": 90,
      "states": [
       "AL",
@@ -38,11 +38,11 @@
       "earlyCloseFee": 0,
       "earlyCloseDays": null
      },
-     "expires": "2027-03-31",
-     "needsVerification": "*"
+     "expires": "2027-01-04",
+     "needsVerification": true
     }
    ],
-   "why": "The bank's own page is clear (ends 3/31/27), so flagging it is optional."
+   "why": "Read 12/27/26: the bank's page shows $300 to 1/4/27 and nothing more. The post and the offer on file have $450 to 3/31/27, so the bonus differs and it's flagged."
   },
   {
    "id": "happen-bank",
@@ -71,11 +71,11 @@
       "earlyCloseDays": null
      },
      "expires": "2027-12-31",
-     "needsVerification": true,
+     "needsVerification": "*",
      "keepOpenDays": 90
     }
    ],
-   "why": "Netspend's offer page: qualifying window 5/1/26 to 12/31/27."
+   "why": "Netspend's offer page: qualifying window 5/1/26 to 12/31/27. The page is clear and agrees with the post on the bonus and the direct deposit, so flagging it is optional."
   },
   {
    "id": "lili",
@@ -131,7 +131,7 @@
    "offers": [
     {
      "institution": "Alliant Credit Union",
-     "bonus": 200,
+     "bonus": 100,
      "directDepositTotal": 500,
      "minBalance": 1000,
      "minBalDays": "*",
@@ -142,14 +142,30 @@
      "states": null,
      "fee": {
       "monthly": 0,
-      "earlyCloseFee": 10,
-      "earlyCloseDays": 90
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
      },
      "expires": null,
      "needsVerification": true
+    },
+    {
+     "institution": "Alliant Credit Union",
+     "bonus": 350,
+     "directDepositTotal": 9500,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": 60,
+     "states": null,
+     "fee": {
+      "monthly": 0,
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
+     },
+     "expires": null,
+     "needsVerification": "*"
     }
    ],
-   "why": "Rakuten's offer page: 5 debit purchases of $10+ and a $1,000 balance on day 45, which the post and the offer on file leave out; it shows $200 beside 'was $100'. Direct deposit is due 30 days after the Rakuten click, the purchases and balance by day 45, so 30 or 45. The copy on file for this test is missing the $1,000 balance on purpose."
+   "why": "Read 12/27/26 on Rakuten: $100 for High-Rate Checking (the post says $200, so it's flagged) and $350 for Jumbo High-Rate Checking, two accounts, so two offers. 5 debit purchases of $10+ and, for the first, $1,000 on day 45. Direct deposit is due 30 days after the Rakuten click, the purchases and balance by day 45, so 30 or 45. Alliant's own fee schedule (January 2026) has no early closing fee; the post's $10 isn't on it. The copy on file for this test is missing the $1,000 balance on purpose."
   },
   {
    "id": "us-bank-checking",
@@ -215,7 +231,7 @@
    "title": "Wells Fargo $400/$550/$825 Business Checking Bonus",
    "url": "https://www.doctorofcredit.com/wells-fargo-400-825-business-checking-bonus/",
    "action": "unchanged",
-   "why": "The list has the first tier; the higher ones are in its notes, so any tier is accepted.",
+   "why": "The list has the first tier with the others in its notes, and a listed deal keeps its tier. Any tier is accepted.",
    "offers": [
     {
      "business": true,
@@ -261,9 +277,30 @@
    "id": "pinnacle",
    "title": "[TN only] Pinnacle Financial Partners $200 Mastercard Checking Bonus",
    "url": "https://www.doctorofcredit.com/tn-only-pinnacle-financial-partners-200-mastercard-checking-bonus/",
-   "action": "skip",
-   "skipReason": "stale or expired",
-   "why": "No bank link, no update since 2023, latest end date 7/31/25: stale, not unclear."
+   "action": [
+    "skip",
+    "add"
+   ],
+   "skipReason": "not open in Indiana",
+   "why": "Read 12/27/26: open to 1/31/27 on Pinnacle's Titans page. The post presumes Tennessee only; the bank has no branch in Indiana, opens accounts online and names no states, so skipping it or keeping it flagged are both fine.",
+   "offers": [
+    {
+     "institution": "Pinnacle Financial Partners",
+     "bonus": 200,
+     "directDepositTotal": 1000,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": 90,
+     "states": "*",
+     "fee": {
+      "monthly": 8,
+      "earlyCloseFee": "*",
+      "earlyCloseDays": "*"
+     },
+     "expires": "2027-01-31",
+     "needsVerification": true
+    }
+   ]
   },
   {
    "id": "zing",
@@ -357,12 +394,18 @@
    "title": "[PA, OH, IN, KY, or WV, In Branch Or Phone only] First Commonwealth Bank $300-$500 Business Checking Bonus",
    "url": "https://www.doctorofcredit.com/24736-2/",
    "action": "unchanged",
-   "why": "Open in Indiana, ends 12/29/26.",
+   "why": "Open in Indiana, ends 12/29/26. $5,000 in total deposits, nothing to keep.",
    "offers": [
     {
      "business": true,
      "directDepositTotal": 0,
-     "states": null,
+     "states": [
+      "PA",
+      "OH",
+      "IN",
+      "KY",
+      "WV"
+     ],
      "institution": "First Commonwealth Bank",
      "bonus": 500,
      "minBalance": 5000,
@@ -370,7 +413,8 @@
      "fee": {
       "monthly": 0
      },
-     "expires": "2026-12-29"
+     "expires": "2026-12-29",
+     "minBalDays": 1
     }
    ],
    "onFile": "rev_20261205_first_commonwealth_business"

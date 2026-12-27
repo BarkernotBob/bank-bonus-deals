@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score a deal-scrape run against the hand-labeled test set .
+"""Score a deal-scrape run against the hand-labeled test set.
 
     python3 -I tools/score.py RUN.json [LABELS.json]
 
@@ -60,6 +60,9 @@ def compare(want, got):
     misses = []
     checks = [(f, want.get(f), got.get(f)) for f in TOP if f in want]
     wf, gf = want.get("fee") or {}, got.get("fee") or {}
+    # With no closing fee there's no window: 0 and empty both say so.
+    if wf.get("earlyCloseFee") == 0 and _empty(wf.get("earlyCloseDays")) and gf.get("earlyCloseDays") == 0:
+        gf = {**gf, "earlyCloseDays": None}
     checks += [(f"fee.{f}", wf.get(f), gf.get(f)) for f in FEE if f in wf]
     for f, w, g in checks:
         total += 1

@@ -1,5 +1,5 @@
 {
- "about": "A fixed copy of a few deals for the blind run. Two are out of date on purpose.",
+ "about": "A fixed copy of a few deals for the blind run. Three are out of date on purpose.",
  "deals": [
   {
    "id": "offer_1795618439_n4ak",
@@ -159,7 +159,7 @@
    "bonusTiming": "Within 30 days of meeting the requirements",
    "fee": {
     "monthly": 15,
-    "graceMonths": 0,
+    "graceMonths": 2,
     "avoid": [
      {
       "type": "deposit",
@@ -170,6 +170,21 @@
       "type": "balance",
       "kind": "daily",
       "amount": 1500
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "age",
+      "kind": "under",
+      "age": 25
+     },
+     {
+      "type": "other",
+      "text": "A monthly non-civilian military direct deposit with Worldwide Military Banking"
      }
     ],
     "earlyCloseFee": 0,
@@ -200,12 +215,22 @@
    "bonusTiming": "Within 30 days after day 60",
    "fee": {
     "monthly": 15,
-    "graceMonths": 0,
+    "graceMonths": 2,
     "avoid": [
      {
       "type": "balance",
-      "amount": 2000,
-      "kind": "daily"
+      "kind": "daily",
+      "amount": 2000
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "product",
+      "text": "Owning a Premier Checking or Private Bank Checking account"
      }
     ],
     "earlyCloseFee": 0,
@@ -230,7 +255,7 @@
    "daysToCompleteReq": 60,
    "minBalance": 5000,
    "minBalDays": 1,
-   "keepOpenDays": 0,
+   "keepOpenDays": 120,
    "additionalRequirements": "New business checking with promo code FCBIZ2 by 12/29/26; 10+ qualifying transactions and $5,000+ new-money deposits within 60 days ($300 for $3,000). Business EIN with no FCB checking. PA, OH, IN, KY, WV markets.",
    "bonusTiming": "Within 120 days of opening",
    "fee": {
@@ -240,11 +265,9 @@
     "earlyCloseFee": 0,
     "earlyCloseDays": 0
    },
-   "reopenRule": "wait",
-   "reopenFrom": "closed",
+   "reopenRule": "once",
    "reopenChecked": "2026-12-05",
-   "monthsTillReopen": 0,
-   "churnable": true,
+   "churnable": false,
    "states": [
     "PA",
     "OH",

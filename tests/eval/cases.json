@@ -1,6 +1,6 @@
 {
  "about": "Inputs for a blind run of RULES.md, with on_file.json as the list. Treat today as the date below. For each case decide the action (add, changed, unchanged or skip) and, unless it's a skip, write the terms you read on the bank's page. Write the run as {\"cases\": [{\"id\", \"action\", \"skipReason\", \"onFile\", \"offers\": [...]}]}.",
- "today": "2026-12-26",
+ "today": "2026-12-27",
  "cases": [
   {
    "id": "fifth-third",

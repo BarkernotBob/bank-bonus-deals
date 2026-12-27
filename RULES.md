@@ -39,7 +39,8 @@ Skip:
   listed employer, or a family member already at the bank doesn't count.
   Skip it otherwise (reason: not open in Indiana). If the membership page
   can't be read or doesn't settle it, keep the post with `needsVerification:
-  true` and say why.
+  true` and say why. A bank has no membership page: look for the states it
+  opens accounts in, or an in-branch rule, and treat silence the same way.
 
 Write down each skipped post's title and the reason, for the pull request.
 
@@ -61,12 +62,13 @@ posts themselves. For each kept post:
 2. Open that offer page and read its terms and fine print. Take every field
    from it when it states one. Put the page in `source.bank`.
 3. If the post links more than one offer page (a referral page and a promo
-   page, say), use the one that matches the post's offer and set
-   `needsVerification: true`, naming both pages in `notes`.
+   page, say), use the one that matches the post's offer and name both in
+   `notes`. Set `needsVerification: true` only if their terms differ.
 4. Fill what the offer page leaves out (often the monthly fee, how to avoid
    it, or an early closure fee) from the bank's fee schedule if the page links
    one, otherwise from the post. Say in `notes` where each such figure came
-   from.
+   from. When the bank's own fee schedule lists no early closing fee, it's
+   `0`, even if the post names one.
 5. If the offer page shows blank figures (filled in by a script), read it in
    a browser if the run has one. If it can't be read at all, or the post has
    no bank link and a search on the bank's own site finds no offer page, use
@@ -87,6 +89,8 @@ posts themselves. For each kept post:
 - Tiers on one account: use the **highest tier anyone can get**, but never one
   that needs a balance over **$25,000**, and never one with both a direct deposit and a balance
   over $5,000. Put the other tiers in `notes`.
+- A deal already on the list keeps the tier it has, with the others in `notes`.
+  Which tier is listed isn't a changed term.
 - A tier only open at some branches or to some towns doesn't count as
   "anyone can get".
 - Parts that stack (for example $200 for a direct deposit plus $100 for debit
@@ -123,16 +127,16 @@ and refuses any other. Leave out a field that has no value.
 | `business` | `true` for a business offer. Leave it out for a personal one. |
 | `bonus` | Dollars for the tier you picked, all stacking parts included. |
 | `directDepositTotal` | Total direct deposit dollars that tier needs. For a monthly direct deposit, the monthly amount times the months the bank requires it (for example $1,000 a month for 6 months is `6000`); if the page doesn't say how many months, use one month's amount and flag it. `0` when no direct deposit is needed. Empty when it's needed but no amount is given. |
-| `requiresMultipleDeposits`, `nbDeposits` | `true` and the count when the terms ask for more than one deposit. |
-| `minBalance`, `minBalDays` | A balance you must keep, and for how many days. Count the days from the last day you're allowed to make the deposit to the end of the hold, which is the shortest time the money is tied up (deposit by day 30, keep through day 60: `30`). Empty when there's none. |
+| `requiresMultipleDeposits`, `nbDeposits` | `true` and the count when the terms ask for more than one deposit. "Recurring" with no count: leave both out, and don't flag it for that. |
+| `minBalance`, `minBalDays` | A balance you must keep, and for how many days. Count the days from the last day you're allowed to make the deposit to the end of the hold, which is the shortest time the money is tied up (deposit by day 30, keep through day 60: `30`). A balance checked on one day only is `1`. When the terms ask for a total of deposits from any source, with nothing to keep, put the total in `minBalance` with `minBalDays` `1`: it's the money someone needs on hand. Direct deposits never go here. Empty when there's none. |
 | `daysToCompleteReq` | Days from opening to finish the deposit or direct deposit requirement. Put other deadlines (debit purchases, a balance check) in `additionalRequirements`. |
 | `additionalRequirements` | Everything else in one line: debit purchases, e-statements, promo code, branch visit, who's eligible by county or age. |
 | `states` | Two-letter codes of the states it's open in. Empty for nationwide, including when the bank's membership page has a way in open to anyone. |
 | `fee.monthly` | The monthly fee. `0` for no fee. |
-| `fee.graceMonths` | Months before the fee starts, when the bank waives it at first ("no fee for the first 3 statement cycles" is `3`). `0` when it starts at once. |
+| `fee.graceMonths` | Months before the fee starts, when the bank waives it at first ("no fee for the first 3 statement cycles" is `3`; a number of days counts as whole months, rounded down, so 64 days is `2`). `0` when it starts at once. |
 | `fee.avoid` | Each way to avoid the fee, one entry per way, any one of which waives it. See "Fee waivers" below. `[]` when there's no fee or no way around it. |
 | `fee.earlyCloseFee`, `fee.earlyCloseDays` | The fee for closing early and the window in days. `0` when the post or bank says there's none. Also note in `notes` when closing early takes the bonus back. |
-| `keepOpenDays` | Days the account must stay open or the bonus is lost (for example six months is `180`). |
+| `keepOpenDays` | Days the account must stay open or the bonus is lost (for example six months is `180`). When it only has to be open at payout, the last day the bank says it can pay, counted from opening. Leave it out when the page gives no day. |
 | `reopenRule` | From the eligibility terms: `"wait"` when you can get the bonus again after a time ("not for anyone who had a checking account in the last 12 months"), `"once"` when it's once per person ever ("not for current or former customers"). Leave it out when the terms don't say. |
 | `monthsTillReopen` | With `"wait"`, the months (a year is `12`, 180 days is `6`). Empty otherwise. |
 | `reopenFrom` | With `"wait"`, what the months are counted from: `"closed"` (the account was closed), `"opened"` (the account was opened), or `"paid"` (a bonus was received). Leave it out when the terms don't say; the app then counts from the bonus payout. |
