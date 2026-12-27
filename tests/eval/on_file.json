@@ -1,0 +1,285 @@
+{
+ "about": "A fixed copy of a few deals for the blind run. Three are out of date on purpose.",
+ "deals": [
+  {
+   "id": "offer_1795618439_n4ak",
+   "institution": "Fifth Third",
+   "bonus": 450,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 5000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New Momentum or Preferred checking by 3/31/2027. $300 for payroll or government direct deposits totaling $500+ within 90 days. Another $150 for raising total Fifth Third deposit balances by $5,000+ in new money within 45 days of redeeming the offer code and keeping it 90 days (needs the $300 too). Not if you own a Fifth Third deposit account or closed one within the last 13 months; one promo per year.",
+   "avoidFees": "No monthly fee; no early closure fee",
+   "bonusTiming": "Within 10 business days after requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 13,
+   "churnable": true,
+   "states": [
+    "OH",
+    "IN",
+    "KY",
+    "MI",
+    "NC",
+    "FL",
+    "GA",
+    "TN",
+    "SC",
+    "WV",
+    "IL"
+   ],
+   "expires": "2027-03-31",
+   "source": {
+    "bank": "https://www.53.com/content/fifth-third/en/mkg/checking-offer.html",
+    "read": "2026-12-05"
+   }
+  },
+  {
+   "id": "doc_keypoint_20261128",
+   "institution": "KeyPoint Credit Union",
+   "bonus": 300,
+   "directDepositTotal": 6000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 6,
+   "daysToCompleteReq": 240,
+   "keepOpenDays": 270,
+   "additionalRequirements": "Money4Me Checking with promo code NM26 at opening; $10 opening deposit; KeyPoint membership. Recurring direct deposit of $1,000+ per month (salary, pension, Social Security or government benefits; transfers and P2P don't count) set up within 60 days; $50 paid for each consecutive month, up to 6 months. A break in direct deposit forfeits the rest. New members only: no KeyPoint account in the previous two years. Age 18+. Open outside California by joining the Financial Fitness Association during sign-up, which KeyPoint arranges at no cost (KeyPoint's membership page lists this route with no state limit). eStatements avoid a $2 paper statement fee.",
+   "bonusTiming": "$50 a month; all paid within 9 months of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "doc": "https://www.doctorofcredit.com/ca-only-keypoint-credit-union-200-checking-bonus/",
+    "bank": "https://kpcu.com/Checking/Money4Me",
+    "read": "2026-12-05"
+   }
+  },
+  {
+   "id": "seed_02",
+   "institution": "Alliant",
+   "bonus": 200,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 45,
+   "keepOpenDays": 0,
+   "additionalRequirements": "",
+   "avoidFees": "No monthly fee (High-Rate Checking)",
+   "bonusTiming": "Rakuten cash back, within 45 days per Rakuten",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://rakuten.com/shop/alliantcreditunionchecking",
+    "bank": "https://www.alliantcreditunion.org/bank/high-yield-checking-account",
+    "read": "2026-12-05"
+   }
+  },
+  {
+   "id": "seed_28",
+   "institution": "U.S. Bank",
+   "bonus": 400,
+   "directDepositTotal": 8000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 90,
+   "minBalance": 1500,
+   "keepOpenDays": 0,
+   "additionalRequirements": "U.S. Bank Smartly Checking via the promo page; fund $25 within 60 days; enroll in mobile/online banking within 90 days; 2+ direct deposits totaling $8,000+ within 90 days. Tiers $250 ($2,000-$4,999), $350 ($5,000-$7,999). Not if you had U.S. Bank checking or a checking bonus in the last 12 months.",
+   "avoidFees": "$1,500 monthly DD, $1,500 avg balance, Smartly Visa card, age 13-24 or 65+",
+   "bonusTiming": "Within 30 days after all requirements",
+   "fee": {
+    "monthly": 12,
+    "graceMonths": 2,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 1500,
+      "kind": "average"
+     },
+     {
+      "type": "deposit",
+      "amount": 1000,
+      "kind": "total"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-06-01",
+   "source": {
+    "bank": "https://www.usbank.com/splash/checking/2026-q4-digital-checking-offer.html",
+    "read": "2026-12-05"
+   }
+  },
+  {
+   "id": "doc_wells_fargo_500_20261205",
+   "institution": "Wells Fargo",
+   "bonus": 500,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 120,
+   "additionalRequirements": "New consumer checking customers only (Everyday Checking online, any eligible checking in branch, offer code from the page). $1,000+ qualifying electronic deposits (ACH direct deposit, RTP/FedNow, some third-party payment credits) within 90 calendar days. Not if you got a Wells Fargo consumer checking bonus in the last 12 months.",
+   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 relationship balances, age 17-24",
+   "bonusTiming": "Within 30 days of meeting the requirements",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 2,
+    "avoid": [
+     {
+      "type": "deposit",
+      "kind": "total",
+      "amount": 500
+     },
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 1500
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "age",
+      "kind": "under",
+      "age": 25
+     },
+     {
+      "type": "other",
+      "text": "A monthly non-civilian military direct deposit with Worldwide Military Banking"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-01-12",
+   "source": {
+    "bank": "https://accountoffers.wellsfargo.com/welcomebonus/",
+    "read": "2026-12-05"
+   }
+  },
+  {
+   "id": "rev_20261205_wells_fargo_business",
+   "institution": "Wells Fargo",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "minBalance": 2500,
+   "minBalDays": 30,
+   "keepOpenDays": 90,
+   "additionalRequirements": "Initiate Business Checking. Deposit new money so the balance on day 30 is $2,500 ($550 for $10k, $825 for $25k), keep it through day 60, and make 5 qualifying transactions.",
+   "avoidFees": "$2,000 daily balance",
+   "bonusTiming": "Within 30 days after day 60",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 2,
+    "avoid": [
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 2000
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "product",
+      "text": "Owning a Premier Checking or Private Bank Checking account"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2027-01-13",
+   "source": {
+    "bank": "https://accountoffers.wellsfargo.com/businesscheckinga/",
+    "read": "2026-12-05"
+   }
+  },
+  {
+   "id": "rev_20261205_first_commonwealth_business",
+   "institution": "First Commonwealth Bank",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 5000,
+   "minBalDays": 1,
+   "keepOpenDays": 120,
+   "additionalRequirements": "New business checking with promo code FCBIZ2 by 12/29/26; 10+ qualifying transactions and $5,000+ new-money deposits within 60 days ($300 for $3,000). Business EIN with no FCB checking. PA, OH, IN, KY, WV markets.",
+   "bonusTiming": "Within 120 days of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "states": [
+    "PA",
+    "OH",
+    "IN",
+    "KY",
+    "WV"
+   ],
+   "expires": "2026-12-29",
+   "source": {
+    "bank": "https://www.fcbanking.com/fcbiz/",
+    "read": "2026-12-05"
+   }
+  }
+ ]
+}

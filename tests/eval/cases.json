@@ -1,0 +1,170 @@
+{
+ "about": "Inputs for a blind run of RULES.md, with on_file.json as the list. Treat today as the date below. For each case decide the action (add, changed, unchanged or skip) and, unless it's a skip, write the terms you read on the bank's page. Write the run as {\"cases\": [{\"id\", \"action\", \"skipReason\", \"onFile\", \"offers\": [...]}]}.",
+ "today": "2026-12-27",
+ "cases": [
+  {
+   "id": "fifth-third",
+   "title": "[CA, TX, AL, FL, GA, IL, IN, KY, MI, NC, OH, TN, WV, SC, AZ] Fifth Third $300 + $150 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/"
+  },
+  {
+   "id": "happen-bank",
+   "title": "[Targeted] Happen Bank (Formerly LendingClub) Level Up $400 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/targeted-lendingclub-level-up-200-checking-bonus/"
+  },
+  {
+   "id": "netspend",
+   "title": "Netspend $200 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/netspend-200-checking-bonus/"
+  },
+  {
+   "id": "lili",
+   "title": "Lili (Fintech) $300 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/lili-fintech-300-business-checking-bonus/"
+  },
+  {
+   "id": "keypoint",
+   "title": "[CA only] KeyPoint Credit Union $300 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ca-only-keypoint-credit-union-200-checking-bonus/"
+  },
+  {
+   "id": "heritage",
+   "title": "[CA Only] Heritage Community Credit Union $500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ca-only-heritage-community-credit-union-500-checking-bonus/"
+  },
+  {
+   "id": "alliant",
+   "title": "Alliant Credit Union $200 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/"
+  },
+  {
+   "id": "us-bank-checking",
+   "title": "U.S. Bank $450 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/u-s-bank-450-100-checking-bonus/"
+  },
+  {
+   "id": "us-bank-savings",
+   "title": "[Targeted] U.S. Bank Smartly Savings $500 Bonus",
+   "url": "https://www.doctorofcredit.com/targeted-u-s-bank-smartly-savings-500-bonus/"
+  },
+  {
+   "id": "wells-fargo",
+   "title": "Wells Fargo $500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/wells-fargo-500-checking-bonus/"
+  },
+  {
+   "id": "wells-fargo-business",
+   "title": "Wells Fargo $400/$550/$825 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/wells-fargo-400-825-business-checking-bonus/"
+  },
+  {
+   "id": "wells-fargo-premier",
+   "title": "(Update) Wells Fargo Premier $2,500/$3,500 Bank or Investing Bonus (Requires $250k/$500k In Cash/Assets)",
+   "url": "https://www.doctorofcredit.com/wells-fargo-premier-2500-bank-or-investing-bonus-requires-250000-in-cash-assets/"
+  },
+  {
+   "id": "revolut",
+   "title": "Revolut $100 Bonus Via Finder, Direct Deposit Not Required",
+   "url": "https://www.doctorofcredit.com/revolut-100-bonus-via-finder-direct-deposit-not-required/"
+  },
+  {
+   "id": "pinnacle",
+   "title": "[TN only] Pinnacle Financial Partners $200 Mastercard Checking Bonus",
+   "url": "https://www.doctorofcredit.com/tn-only-pinnacle-financial-partners-200-mastercard-checking-bonus/"
+  },
+  {
+   "id": "zing",
+   "title": "[CO Only] Zing Credit Union $300 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/co-only-zing-credit-union-300-checking-bonus/"
+  },
+  {
+   "id": "american-bank-trust",
+   "title": "[SD & MN, In Branch Only] American Bank & Trust $600 Checking Bonus + $150 Savings Bonus",
+   "url": "https://www.doctorofcredit.com/sd-mn-american-bank-trust-250-checking-bonus/"
+  },
+  {
+   "id": "popular-business",
+   "title": "[FL, NJ, NY] Popular Bank $600 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/fl-nj-ny-popular-bank-400-business-checking-bonus/"
+  },
+  {
+   "id": "on-tap",
+   "title": "[CO only] On Tap Credit Union $150 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/co-only-on-tap-credit-union-150-checking-bonus/"
+  },
+  {
+   "id": "goldenwest",
+   "title": "[UT, ID] Goldenwest Credit Union $250 Checking Bonus (Ages 13-25, No Direct Deposit Required)",
+   "url": "https://www.doctorofcredit.com/ut-goldenwest-credit-union-250-checking-bonus-ages-13-25-no-direct-deposit-required/"
+  },
+  {
+   "id": "columbia-business",
+   "title": "[CA, In Branch] Columbia Bank $500 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/wa-or-id-in-branch-columbia-bank-300-checking-bonus/"
+  },
+  {
+   "id": "first-commonwealth-business",
+   "title": "[PA, OH, IN, KY, or WV, In Branch Or Phone only] First Commonwealth Bank $300-$500 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/24736-2/"
+  },
+  {
+   "id": "metro",
+   "title": "[MA, Southern NH only] Metro Credit Union $400/$500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ma-only-metro-credit-union-300-checking-bonus/"
+  },
+  {
+   "id": "td-bank",
+   "title": "TD Bank $300 Checking & $200 Savings [CT, DC, DE, FL, MD, ME, MA, NC, NH, NJ, NY, PA, RI, SC, VT, & VA]",
+   "url": "https://www.doctorofcredit.com/targeted-td-bank-300-checking-200-savings-bonus/"
+  },
+  {
+   "id": "citizens",
+   "title": "[CT, D.C., DE, FL, MA, MD, MI, NH, NJ, NY, OH, PA, RI, VT, VA] Citizens Bank $400 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ct-de-ma-mi-nh-nj-ny-oh-pa-ri-vt-citizens-bank-400-checking-bonus-2/"
+  },
+  {
+   "id": "binance",
+   "title": "Binance: Earn $10-$150 In Crypto For Depositing $100-$1,000"
+  },
+  {
+   "id": "citigold-changes",
+   "title": "Citigold Making Changes To $200/$400 Annual Subscription Benefit (Spotify & Hulu To Be Removed, ChatGPT Added)"
+  },
+  {
+   "id": "truist-paze",
+   "title": "Truist: Pay With Paze & Get $10 off $20 (Limit 1)"
+  },
+  {
+   "id": "x-money",
+   "title": "X Money: Earn 5% Back On Up To $1,000 In Debit Card Purchases (11/23 – 11/30)"
+  },
+  {
+   "id": "clear-street",
+   "title": "Clear Street 3% Brokerage Match (5 Year Hold)"
+  },
+  {
+   "id": "webull",
+   "title": "WeBull Brokerage 2% Transfer Match (36 Month Hold)"
+  },
+  {
+   "id": "t-rowe-529",
+   "title": "T. Rowe Price 529 Plan Bonus: Get $250 With $250 Contribution"
+  },
+  {
+   "id": "banks-ai-terms",
+   "title": "Banks Updating Terms To Restrict AI Access"
+  },
+  {
+   "id": "albert",
+   "title": "Albert (Fintech): Get $1,000 In Stock (Requires $39.99 Per Month Account For 12 Months + 10k Invested)"
+  },
+  {
+   "id": "crypto-com",
+   "title": "Crypto.com Stocks: 2%-3% Transfer Bonus (Two Year Hold Period)"
+  },
+  {
+   "id": "altra-expired",
+   "title": "[Expired] [MN, WI, TN, TX] Altra Federal Credit Union $300 Checking Bonus (December 1st Only)"
+  }
+ ]
+}
