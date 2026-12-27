@@ -70,8 +70,9 @@
      "minBalance": "Your Alliant Checking Account must be open and in good standing and have a minimum balance of $1,000 on the 45th day after account opening."
     }
    },
-   "notes": "The bonus is on Rakuten, not Alliant's own page. Rakuten's amount moves: $200 earlier in December 2026, $100 when last read, so check it before you click. Rakuten allows one Alliant offer per new member, this or the Jumbo Checking one. Anyone can join Alliant.",
-   "checked": "2026-12-27"
+   "notes": "Rakuten's amount moves, so check it before you click: $100 when last read, $200 in Doctor of Credit's December post. The bonus is on Rakuten, not Alliant's own page. Rakuten allows one Alliant offer per new member, this or the Jumbo Checking one. Anyone can join Alliant.",
+   "checked": "2026-12-27",
+   "needsVerification": true
   },
   {
    "id": "seed_03",
@@ -1158,11 +1159,11 @@
    "daysToCompleteReq": 90,
    "keepOpenDays": 120,
    "additionalRequirements": "Everyday Checking with offer code by 1/13/27, $25 opening deposit; $1,000+ qualifying direct deposits within 90 calendar days. Not if you got a Wells Fargo consumer checking bonus in the past 12 months.",
-   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 relationship balances, age 17-24",
+   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 combined balances, age 17 to 24, or a Worldwide Military Banking direct deposit",
    "bonusTiming": "Within 30 calendar days after requirements",
    "fee": {
     "monthly": 15,
-    "graceMonths": 0,
+    "graceMonths": 2,
     "avoid": [
      {
       "type": "deposit",
@@ -1173,6 +1174,21 @@
       "type": "balance",
       "kind": "daily",
       "amount": 1500
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "age",
+      "kind": "under",
+      "age": 25
+     },
+     {
+      "type": "other",
+      "text": "A monthly non-civilian military direct deposit with Worldwide Military Banking"
      }
     ],
     "earlyCloseFee": 0,
@@ -1188,10 +1204,11 @@
     "bank": "https://accountoffers.wellsfargo.com/checkingoffer/",
     "read": "2026-12-05",
     "quotes": {
-     "keepOpenDays": "Your new account must stay open through the time we attempt to deposit the bonus."
+     "keepOpenDays": "Your new account must stay open through the time we attempt to deposit the bonus.",
+     "fee.graceMonths": "We’ll waive the monthly service fee for each fee period ending within the first 64 days of opening."
     }
    },
-   "notes": "Uses the same account as Wells Fargo's $500 offer, so only one of the two can be used. No early closing fee (Doctor of Credit)."
+   "notes": "Uses the same account as Wells Fargo's $500 offer, so only one of the two can be used. No early closing fee (Doctor of Credit). No monthly fee for fee periods ending in the first 64 days (Wells Fargo's fee schedule)."
   },
   {
    "id": "seed_32",
@@ -1479,7 +1496,7 @@
    "daysToCompleteReq": 30,
    "minBalance": 4000,
    "minBalDays": 60,
-   "keepOpenDays": 0,
+   "keepOpenDays": 104,
    "additionalRequirements": "Have $4,000 in the account on day 30 and keep it through days 31 to 90 ($750, $1,000 or $1,500 at $25,000, $50,000 or $100,000).",
    "avoidFees": "$10 a month (Simple or Digital Business Checking), waived with a $100 average balance in Simple or $500 in Digital",
    "bonusTiming": "Within 14 days after day 90",
@@ -1509,7 +1526,8 @@
      "reopenRule": "You are not eligible for the business checking cash bonus if you have an existing BMO business checking account or have closed a BMO business checking account within the past 12 months, using the same Taxpayer Identification Number (TIN)/Employer Identification Number (EIN)/Social Security Number (SSN) as the new account.",
      "bonus": "On day 30 after opening the new account, your account balance must be $4,000 or more.",
      "minBalance": "From Day 31 to Day 90, your account balance must be $4,000 or more and it cannot drop below $4,000 during this period.",
-     "bonusTiming": "The cash bonus you qualify for will be deposited into the new checking account within 14 days of meeting the promotion requirements stated above, approximately Day 104."
+     "bonusTiming": "The cash bonus you qualify for will be deposited into the new checking account within 14 days of meeting the promotion requirements stated above, approximately Day 104.",
+     "keepOpenDays": "your checking account must be open, in good standing with a balance greater than zero on the day of payment"
     }
    },
    "notes": "The $400 needs $4,000 on day 30, kept through day 90. A dip pays the lowest tier the balance drops to. The fee listed is for Simple Business Checking; Premium is $15 a month ($1,500 average waives it) and Elite $25. The $50 for closing within 90 days is from a May 2026 write-up, not BMO's page. One bonus per business.",
@@ -2040,14 +2058,12 @@
   {
    "id": "offer_1795618439_n4ak",
    "institution": "Fifth Third",
-   "bonus": 450,
+   "bonus": 300,
    "directDepositTotal": 500,
    "nbDeposits": 1,
    "daysToCompleteReq": 90,
-   "minBalance": 5000,
-   "minBalDays": 90,
    "keepOpenDays": 0,
-   "additionalRequirements": "New Momentum or Preferred checking by 3/31/2027. $300 for payroll or government direct deposits totaling $500+ within 90 days. Another $150 for raising total Fifth Third deposit balances by $5,000+ in new money within 45 days of redeeming the offer code and keeping it 90 days (needs the $300 too). Not if you own a Fifth Third deposit account or closed one within the last 13 months; one promo per year.",
+   "additionalRequirements": "New Momentum or Preferred Checking opened with the page's offer code by 1/4/27. Payroll or government direct deposits totaling $500+ within 90 days. Not if you own a Fifth Third deposit account or closed one within the last 13 months; one promo per year.",
    "avoidFees": "No monthly fee; no early closure fee",
    "bonusTiming": "Within 10 business days after requirements are met",
    "fee": {
@@ -2059,28 +2075,40 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 13,
    "churnable": true,
    "states": [
-    "OH",
+    "AL",
+    "AZ",
+    "CA",
+    "FL",
+    "GA",
+    "IL",
     "IN",
     "KY",
     "MI",
     "NC",
-    "FL",
-    "GA",
-    "TN",
+    "OH",
     "SC",
-    "WV",
-    "IL"
+    "TN",
+    "TX",
+    "WV"
    ],
-   "expires": "2027-03-31",
+   "expires": "2027-01-04",
    "source": {
     "bank": "https://www.53.com/content/fifth-third/en/mkg/checking-offer.html",
-    "read": "2026-12-05"
+    "read": "2026-12-27",
+    "quotes": {
+     "bonus": "Earn $300 when opening an eligible Fifth Third checking account with qualifying activities.",
+     "expires": "Offer expires January 4, 2027.",
+     "directDepositTotal": "Make direct deposits totaling $500 or more within 90 days of opening an account.",
+     "fee.monthly": "No monthly service fee"
+    }
    },
-   "notes": "Two parts: $300 for direct deposit, and $150 more for $5,000 in new money kept for 90 days. The states are from Wallet Hacks. The account has to be open when the bonus is paid."
+   "notes": "The bank's page now shows $300 through 1/4/27. Doctor of Credit's November post has $450 through 3/31/27, with $150 more for $5,000 in new money kept 90 days; no Fifth Third page read shows that part, so check what yours says before you open. The states are from Doctor of Credit. The account has to be open when the bonus is paid.",
+   "needsVerification": true,
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_keypoint_20261128",
@@ -2216,7 +2244,7 @@
    "daysToCompleteReq": 60,
    "minBalance": 5000,
    "minBalDays": 1,
-   "keepOpenDays": 0,
+   "keepOpenDays": 120,
    "additionalRequirements": "New business checking with promo code FCBIZ2 by 12/29/26; 10+ qualifying transactions and $5,000+ new-money deposits within 60 days ($300 for $3,000). Business EIN with no FCB checking. PA, OH, IN, KY, WV markets.",
    "bonusTiming": "Within 120 days of opening",
    "fee": {
@@ -2226,11 +2254,9 @@
     "earlyCloseFee": 0,
     "earlyCloseDays": 0
    },
-   "reopenRule": "wait",
-   "reopenFrom": "closed",
-   "reopenChecked": "2026-12-05",
-   "monthsTillReopen": 0,
-   "churnable": true,
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-27",
+   "churnable": false,
    "states": [
     "PA",
     "OH",
@@ -2241,12 +2267,15 @@
    "expires": "2026-12-29",
    "source": {
     "bank": "https://www.fcbanking.com/fcbiz/",
-    "read": "2026-12-05",
+    "read": "2026-12-27",
     "quotes": {
-     "reopenRule": "If the business EIN (employer identification number) used to open the new account has an existing checking account at the time of account opening, they will not be eligible for the offer."
+     "reopenRule": "Offer is exclusive, not transferable, and limited to one checking reward per customer.",
+     "keepOpenDays": "Rewards will be deposited into active accounts within 120 days from the account opening date and identified as “Promotional Credit” on your monthly statement.",
+     "states": "Available to customers residing in First Commonwealth Bank markets (PA, OH, IN, KY, or WV)."
     }
    },
-   "notes": "Lower tier: $300 for $3,000. Only businesses with an open First Commonwealth checking account are ruled out."
+   "notes": "Lower tier: $300 for $3,000. The $5,000 is a total of new deposits; the page asks for no balance to be kept. One checking reward per customer, and not for a business with an open First Commonwealth checking account.",
+   "checked": "2026-12-27"
   },
   {
    "id": "rev_20261205_wells_fargo_business",
@@ -2256,18 +2285,28 @@
    "directDepositTotal": 0,
    "minBalance": 2500,
    "minBalDays": 30,
-   "keepOpenDays": 0,
+   "keepOpenDays": 90,
    "additionalRequirements": "Initiate Business Checking. Deposit new money so the balance on day 30 is $2,500 ($550 for $10k, $825 for $25k), keep it through day 60, and make 5 qualifying transactions.",
-   "avoidFees": "$2,000 daily balance",
+   "avoidFees": "$2,000 daily balance, $5,000 combined business balances, or owning a Premier or Private Bank Checking account",
    "bonusTiming": "Within 30 days after day 60",
    "fee": {
     "monthly": 15,
-    "graceMonths": 0,
+    "graceMonths": 2,
     "avoid": [
      {
       "type": "balance",
-      "amount": 2000,
-      "kind": "daily"
+      "kind": "daily",
+      "amount": 2000
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "product",
+      "text": "Owning a Premier Checking or Private Bank Checking account"
      }
     ],
     "earlyCloseFee": 0,
@@ -2279,10 +2318,15 @@
    "churnable": true,
    "expires": "2027-01-13",
    "source": {
-    "bank": "https://accountoffers.wellsfargo.com/businesscheckinga/",
-    "read": "2026-12-05"
+    "bank": "https://accountoffers.wellsfargo.com/business-checking-bonus/",
+    "read": "2026-12-27",
+    "quotes": {
+     "fee.graceMonths": "We’ll waive the monthly service fee for each fee period ending within the first 64 days of opening."
+    }
    },
-   "notes": "Higher tiers: $550 at $10,000 and $825 at $25,000. One bonus per business in 24 months. No early closing fee (Doctor of Credit)."
+   "notes": "Higher tiers: $550 at $10,000 and $825 at $25,000. One bonus per business, and per owner, in 24 months. Not if you have a Wells Fargo business checking account or closed one in the past 90 days. No monthly fee for fee periods ending in the first 64 days. Wells Fargo's fee schedule lists no early closing fee.",
+   "checked": "2026-12-27",
+   "reopenChecked": "2026-12-27"
   },
   {
    "id": "rev_20261205_chase_business",
@@ -2458,11 +2502,11 @@
    "daysToCompleteReq": 90,
    "keepOpenDays": 120,
    "additionalRequirements": "New consumer checking customers only (Everyday Checking online, any eligible checking in branch, offer code from the page). $1,000+ qualifying electronic deposits (ACH direct deposit, RTP/FedNow, some third-party payment credits) within 90 calendar days. Not if you got a Wells Fargo consumer checking bonus in the last 12 months.",
-   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 relationship balances, age 17-24",
+   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 combined balances, age 17 to 24, or a Worldwide Military Banking direct deposit",
    "bonusTiming": "Within 30 days of meeting the requirements",
    "fee": {
     "monthly": 15,
-    "graceMonths": 0,
+    "graceMonths": 2,
     "avoid": [
      {
       "type": "deposit",
@@ -2473,6 +2517,21 @@
       "type": "balance",
       "kind": "daily",
       "amount": 1500
+     },
+     {
+      "type": "balance",
+      "kind": "statement",
+      "amount": 5000,
+      "combined": true
+     },
+     {
+      "type": "age",
+      "kind": "under",
+      "age": 25
+     },
+     {
+      "type": "other",
+      "text": "A monthly non-civilian military direct deposit with Worldwide Military Banking"
      }
     ],
     "earlyCloseFee": 0,
@@ -2480,15 +2539,21 @@
    },
    "reopenRule": "wait",
    "reopenFrom": "paid",
-   "reopenChecked": "2026-12-05",
+   "reopenChecked": "2026-12-27",
    "monthsTillReopen": 12,
    "churnable": true,
    "expires": "2027-01-12",
    "source": {
     "bank": "https://accountoffers.wellsfargo.com/welcomebonus/",
-    "read": "2026-12-05"
+    "read": "2026-12-27",
+    "quotes": {
+     "fee.graceMonths": "We’ll waive the monthly service fee for each fee period ending within the first 64 days of opening.",
+     "bonus": "Earn a $500 new checking customer bonus",
+     "directDepositTotal": "Make $1,000 or more in qualifying direct deposits within first 90 days of account opening."
+    }
    },
-   "notes": "Uses the same account as Wells Fargo's $325 offer, so only one of the two can be used. The account has to be open when the bonus is paid. No early closing fee (Doctor of Credit)."
+   "notes": "Uses the same account as Wells Fargo's $325 offer, so only one of the two can be used. The account has to be open when the bonus is paid. No early closing fee (Doctor of Credit). No monthly fee for fee periods ending in the first 64 days (Wells Fargo's fee schedule).",
+   "checked": "2026-12-27"
   },
   {
    "id": "doc_chase_900_20261205",
@@ -3346,7 +3411,9 @@
    "fee": {
     "monthly": 0,
     "graceMonths": 0,
-    "avoid": []
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
    },
    "reopenRule": "once",
    "reopenChecked": "2026-12-27",
