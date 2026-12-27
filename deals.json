@@ -1,0 +1,3265 @@
+{
+ "format": 1,
+ "updated": "2026-12-26",
+ "scope": "Offers someone in Indiana can open, plus nationwide ones.",
+ "deals": [
+  {
+   "id": "seed_01",
+   "institution": "Affinity FCU",
+   "bonus": 100,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Cash Back Debit account; a recurring payroll direct deposit of $500+ in a calendar month within 60 days. Membership by a $5 donation.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "By the last business day of the month after the direct deposit",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "source": {
+    "bank": "https://www.affinityfcu.com/refer",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer valid only for new members who join Affinity by opening a $5 Membership Eligibility Account who have not closed their membership within the last 12 months.",
+     "keepOpenDays": "If the account of the referred member is closed within six (6) months of account opening"
+    }
+   },
+   "notes": "From Affinity's refer page. $100 each for the new member and the person who refers them. The bonus is taken back if the account closes within 6 months."
+  },
+  {
+   "id": "seed_02",
+   "institution": "Alliant",
+   "bonus": 200,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 45,
+   "minBalance": 1000,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Open through Rakuten (paid as Rakuten cash back). New Alliant members only. $500+ opening deposit; one $500+ employer or government direct deposit within 30 days of clicking the Rakuten link; 5 debit purchases of $10+ (totaling $50+) within 45 days; $1,000 balance on day 45.",
+   "avoidFees": "No monthly fee (High-Rate Checking)",
+   "bonusTiming": "Rakuten cash back, within 45 days per Rakuten",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://rakuten.com/shop/alliantcreditunionchecking",
+    "bank": "https://www.alliantcreditunion.org/bank/high-yield-checking-account",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Cash Back is only available for new Alliant members (one Cash Back offer per account)"
+    }
+   },
+   "notes": "The bonus is on Rakuten, not Alliant's own page. An older 2024 version barred anyone who closed an Alliant membership within 180 days. Anyone can join Alliant. No early closing fee."
+  },
+  {
+   "id": "seed_03",
+   "institution": "Ally",
+   "bonus": 300,
+   "directDepositTotal": 6000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 6,
+   "daysToCompleteReq": 210,
+   "keepOpenDays": 0,
+   "additionalRequirements": "First Ally Spending Account with offer code ALLY300 by 12/10/26; fund within 30 days; first $1,000+ qualifying direct deposit within 60 days, then $1,000+ each month for 6 consecutive months ($50 a month). Missing month 1 ends the offer.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Each $50 within 30 days after that month's direct deposits",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-12-10",
+   "source": {
+    "bank": "https://www.ally.com/ally300",
+    "read": "2026-12-05"
+   },
+   "notes": "$50 a month for up to 6 months. The offer page gives no rule for past customers beyond \"first Spending Account\"."
+  },
+  {
+   "id": "seed_04",
+   "institution": "Bank of America",
+   "bonus": 300,
+   "directDepositTotal": 2000,
+   "daysToCompleteReq": 90,
+   "minBalance": 500,
+   "avoidFees": "$4.95 / $500 minimum daily balance",
+   "bonusTiming": "Within 60 days of deposits",
+   "fee": {
+    "monthly": 4.95,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ]
+   },
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "ended": true,
+   "needsVerification": true,
+   "source": {
+    "bank": "https://promotions.bankofamerica.com/offers/chooseyourchecking100",
+    "read": "2026-12-05"
+   },
+   "notes": "Bank of America's page for this offer is gone. Its current personal offer is listed separately."
+  },
+  {
+   "id": "seed_05",
+   "institution": "Blaze CU",
+   "bonus": 250,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Blaze Free Checking ($100 opening deposit); within 60 days set up an automatic payment or direct deposit and make 6 debit card transactions (not ATM). Keep open 6 months. No Blaze checking in last 12 months. Join from Indiana with a one-time $10 donation to the Blaze Foundation.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Deposited when requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "source": {
+    "bank": "https://blazecu.com/about/promotions",
+    "read": "2026-12-05",
+    "quotes": {
+     "additionalRequirements": "one-time donation of $10 to the Blaze Foundation",
+     "keepOpenDays": "Account must remain open for six months."
+    }
+   },
+   "notes": "Anyone can join through a $10 donation to the Blaze Foundation. An automatic payment counts in place of direct deposit. Blaze can take the bonus back if the requirements aren't met."
+  },
+  {
+   "id": "seed_06",
+   "institution": "Capital One",
+   "bonus": 250,
+   "directDepositTotal": 1000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 75,
+   "keepOpenDays": 135,
+   "additionalRequirements": "360 Checking with promo code CHECKING250. At least 2 direct deposits of $500+ each within 75 days.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 135 days of opening (assessed after day 75, up to 60 days to process)",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "source": {
+    "bank": "https://www.capitalone.com/bank/checking250/",
+    "read": "2026-12-05",
+    "quotes": {
+     "bonus": "Receive at least 2 qualifying direct deposits. Each must be $500 or more, within 75 days of account opening.",
+     "reopenRule": "If you have or had an open 360 Checking, Simply Checking, or Total Control Checking account as a primary or secondary account holder with Capital One on or after January 1, 2024, you will be ineligible for the bonus.",
+     "keepOpenDays": "your account must also be open and in good standing at the time the bonus will be deposited"
+    }
+   },
+   "notes": "Not for anyone who had 360 Checking, Simply Checking or Total Control Checking on or after 1/1/2024. That is a fixed date, so it counts as once."
+  },
+  {
+   "id": "seed_07",
+   "institution": "Centier",
+   "bonus": 125,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 90,
+   "additionalRequirements": "New personal checking (promo earn125). Within 90 days add Online Banking or Direct Deposit (page body also lists e-Statements). Not a primary holder on Centier checking in past 12 months. Age 18+.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 90 days of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "estatements"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.centier.com/lp/125-personal-checking-incentive",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "Please note that your account must remain open for the duration of this period for the incentive to be applied."
+    }
+   },
+   "notes": "Signing up for Online Banking is enough, with no deposit needed. Keep it open until the bonus is paid."
+  },
+  {
+   "id": "seed_08",
+   "institution": "Centra",
+   "bonus": 600,
+   "directDepositTotal": 1002,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 90,
+   "additionalRequirements": "Promo code GET600. Cashback or High Interest Checking. $500+ direct deposit each month for 2 months in a row, and eStatements, within 90 days. New members only.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "About 100 days",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": true,
+   "expires": "2025-12-31",
+   "ended": true,
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.centra.org/get600",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "To qualify for this offer, you must qualify for Membership with Centra and cannot be a current Member of the Credit Union."
+    }
+   },
+   "notes": "Ended 12/31/25."
+  },
+  {
+   "id": "seed_09",
+   "institution": "Chartway",
+   "bonus": 300,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "additionalRequirements": "10 debit card transactions / Make a $500 deposit / E statements",
+   "bonusTiming": "Mid month after req met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": true,
+   "expires": "2025-04-15",
+   "ended": true,
+   "source": {
+    "bank": "https://chartway.com/300cash.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer valid to individuals without a current Chartway consumer checking account."
+    }
+   },
+   "notes": "Ended 4/15/25. A later $150 offer ended too."
+  },
+  {
+   "id": "seed_10",
+   "institution": "Chase",
+   "bonus": 400,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 2000,
+   "minBalDays": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Chase Total Checking via coupon; direct deposits totaling $1,000+ within 90 days of coupon enrollment.",
+   "avoidFees": "DD $500+ in statement period, or min avg daily balance",
+   "bonusTiming": "Within 15 days after requirements",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 2000,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "opened",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2027-01-27",
+   "source": {
+    "bank": "https://www.chase.com/personal/offers/total-checking-300",
+    "read": "2026-12-05",
+    "quotes": {
+     "fee.earlyCloseFee": "There is no longer any EATF."
+    }
+   },
+   "notes": "Dates and early closing from Doctor of Credit: extended to 1/27/27, nationwide, no early closing fee. One new-account bonus every two years, counted from the last enrollment."
+  },
+  {
+   "id": "seed_11",
+   "institution": "Citi",
+   "bonus": 325,
+   "directDepositTotal": 0,
+   "requiresMultipleDeposits": true,
+   "daysToCompleteReq": 90,
+   "minBalance": 3000,
+   "minBalDays": 1,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New Citi Regular Checking opened and enrolled in the offer the same day (citi.com/getchecking2, phone or branch), 10/27/26 to 1/11/27. 2+ direct deposits or other qualifying ACH (Zelle, Venmo or PayPal sent as ACH count) totaling $3,000+ within 90 days. Not if you owned a Citi consumer checking account in the last 365 days. Only one new-to-Citi checking offer pays (Direct Deposit, Welcome or Bundled); Citi pays the highest you enrolled in.",
+   "avoidFees": "$15 a month; waived with $250+ in direct deposits a month (rises to $1,000+ from 1/1/27) or a Relationship Tier",
+   "bonusTiming": "Between day 90 and 120 after opening",
+   "fee": {
+    "monthly": 15,
+    "avoid": [
+     {
+      "type": "deposit",
+      "amount": 250,
+      "kind": "total"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "monthsTillReopen": 12,
+   "churnable": false,
+   "expires": "2027-01-11",
+   "source": {
+    "bank": "https://banking.citi.com/cbol/OM/checking/direct-deposit-offer/default.htm",
+    "read": "2026-12-05"
+   },
+   "notes": "Can't be combined with Citi's new money offer. Citi counts Zelle, Venmo or PayPal sent as ACH, so money moved in works in place of a paycheck. Reported on a 1099-INT."
+  },
+  {
+   "id": "seed_12",
+   "institution": "E*Trade",
+   "bonus": 400,
+   "directDepositTotal": 3000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 90,
+   "additionalRequirements": "New Max-Rate Checking with promo code MAXRATE26; 2+ direct deposits of $1,500+ each within 90 days. Not if you had Max-Rate Checking or Checking in the last 12 months.",
+   "bonusTiming": "About 120 days",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-01-10",
+   "ended": true,
+   "source": {
+    "bank": "https://us.etrade.com/promo/checking-offer",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "You are not eligible if you have or had owned or co-owned (joint) a Max-Rate Checking or Checking Account within the last 12 months from when you enroll in this offer."
+    }
+   },
+   "notes": "E*Trade's offer page now says the promotion expired."
+  },
+  {
+   "id": "seed_13",
+   "institution": "Everwise",
+   "bonus": 250,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 500,
+   "minBalDays": 1,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Simply, Plus or Max checking with promo code GET250; within 60 days: eStatements, 10+ debit card purchases, $500+ qualifying electronic deposits (payroll DD or recurring ACH).",
+   "avoidFees": "No Fees",
+   "bonusTiming": "On or before the close of the next full statement after requirements",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "estatements"
+     },
+     {
+      "type": "purchases",
+      "count": 10
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": true,
+   "source": {
+    "bank": "https://www.everwisecu.com/get250",
+    "read": "2026-12-05",
+    "quotes": {
+     "directDepositTotal": "Make qualifying electronic deposit(s) of $500 or more to your new checking account.",
+     "reopenRule": "Members who have received a new checking bonus previously are not eligible"
+    }
+   },
+   "notes": "ACH transfers from another bank count, so a $500 transfer in works in place of a paycheck. Not for anyone who already got an Everwise checking bonus. Membership covers parts of Indiana and Michigan."
+  },
+  {
+   "id": "seed_14",
+   "institution": "First Merchants",
+   "bonus": 600,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 15000,
+   "minBalDays": 83,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Prosper Plus Checking with promo code FMBSEM26 (open 7/29 to 12/31/26): $300 for one $500+ direct deposit within 90 days, plus $300 for a $15,000 minimum daily balance from day 8 to day 90. IN, MI, OH, IL. Not if you had First Merchants checking in the last 24 months.",
+   "avoidFees": "one $1,500 direct deposit a month or $20,000 combined balances",
+   "bonusTiming": "About 180 days",
+   "fee": {
+    "monthly": 25,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 1500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 50,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": false,
+   "states": [
+    "IN",
+    "MI",
+    "OH",
+    "IL"
+   ],
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.firstmerchants.com/personal/banking/checking-accounts/prosper-plus-checking",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "have not had a First Merchants checking account in the previous 24 months"
+    }
+   },
+   "notes": "First Merchants' own page shows no bonus. Terms are from Money's My Life and The Bonus Stack (11/13/26). A separate $600 version is for Michigan only. The $50 closing fee is from Doctor of Credit's post on the Michigan version."
+  },
+  {
+   "id": "seed_15",
+   "institution": "Flagstar",
+   "bonus": 500,
+   "directDepositTotal": 7500,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 90,
+   "minBalance": 600,
+   "minBalDays": 90,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Elite Checking: $2,500+ direct deposits in each of three 30-day periods ($7,500 total). New personal checking customers; one per household. (Ready Checking $400 for $500 x3 is FL, MI, OH only.)",
+   "avoidFees": "$25,000 combined avg balance, or active-duty/veteran",
+   "bonusTiming": "91-104 days after opening",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "source": {
+    "bank": "https://www.flagstar.com/personal/bank/promo/checking/cash-offer.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "fee.earlyCloseFee": "reclamation of bonus may be imposed for accounts closed within 180 days"
+    }
+   },
+   "notes": "One bonus per household. The bonus can be taken back if the account closes within 180 days."
+  },
+  {
+   "id": "seed_16",
+   "institution": "Great River FCU",
+   "bonus": 100,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Needs a referral from an existing Great River member. Join (anyone in the U.S. via the free American Consumer Council), then within 60 days open checking with direct deposit or 5+ debit card transactions, or get an approved loan or card.",
+   "avoidFees": "No monthly fee; $25 if closed within 90 days",
+   "bonusTiming": "Around the 15th of the month after day 60",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 90
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.greatriverfcu.org/refer/",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Referred member must not have had a previous membership at GRFCU to qualify."
+    }
+   },
+   "notes": "Only for people referred by a current member. Anyone in the U.S. can join through the free American Consumer Council. The $25 fee for closing within 90 days is from bonus trackers; Great River's own fee schedule wasn't found."
+  },
+  {
+   "id": "seed_17",
+   "institution": "Huntington",
+   "bonus": 400,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 90,
+   "additionalRequirements": "Perks Checking with promo code; qualifying direct deposits totaling $500+ within 90 days; keep open 90 days. New personal checking customers only.",
+   "avoidFees": "$1,000 total monthly deposits or $5,000 relationship balance",
+   "bonusTiming": "Within 14 days after requirements",
+   "fee": {
+    "monthly": 10,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "deposit",
+      "amount": 1000,
+      "kind": "total"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AL",
+    "AR",
+    "CO",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "NC",
+    "OH",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "WV",
+    "WI"
+   ],
+   "expires": "2027-01-15",
+   "source": {
+    "bank": "https://huntington.com/checking-account-promotions-bonuses-offers",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "keep your account open for at least 90 days",
+     "reopenRule": "Huntington reserves the right to limit an individual to one account-related gift incentive per rolling 24-month period"
+    }
+   },
+   "notes": "One bonus per person in 24 months, at the bank's discretion. Platinum Perks ($600 for $25,000 in new money) is listed separately and can't be combined with this one."
+  },
+  {
+   "id": "seed_18",
+   "institution": "KeyBank",
+   "bonus": 500,
+   "directDepositTotal": 5000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Key Select Checking with offer code KCMB1226, $50 opening deposit, $5,000+ eligible direct deposits within 90 days. Not if primary owner of KeyBank personal checking in last 12 months. Other tier: Key Smart Checking $300 for $2,000 DD (code KCMA1226, no fee). Separate $100 annual bonus for $60,000 DD in 12 months.",
+   "avoidFees": "DD $3,000/cycle or $15,000 combined balance",
+   "bonusTiming": "Within 60 days of meeting requirements",
+   "fee": {
+    "monthly": 25,
+    "graceMonths": 3,
+    "avoid": [
+     {
+      "type": "deposit",
+      "kind": "total",
+      "amount": 3000
+     },
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 15000,
+      "combined": true
+     }
+    ],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AK",
+    "CO",
+    "CT",
+    "ID",
+    "IN",
+    "MA",
+    "ME",
+    "MI",
+    "NY",
+    "OH",
+    "OR",
+    "PA",
+    "UT",
+    "VT",
+    "WA"
+   ],
+   "expires": "2027-05-21",
+   "checked": "2026-12-19",
+   "source": {
+    "bank": "https://www.key.com/personal/checking/checking-account-bonus-offers.html",
+    "read": "2026-12-19",
+    "quotes": {
+     "bonus": "Earn $500",
+     "directDepositTotal": "a total of $5,000 or more in eligible direct deposits within 90 days of account opening",
+     "bonusTiming": "We'll deposit your bonus into your account within 60 days of when you meet the requirements."
+    }
+   },
+   "notes": "The states are from Doctor of Credit; the bank's page only says geographic restrictions apply. KeyBank's fine print gives a $25 fee for closing within 180 days, which Doctor of Credit thinks is now $0. The page also says one account opening gift per person, which may mean once ever."
+  },
+  {
+   "id": "seed_19",
+   "institution": "Langley FCU",
+   "bonus": 300,
+   "directDepositTotal": 3000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 120,
+   "additionalRequirements": "Open Langley Checking within 30 days of joining, code LANGLEYBONUS2026, and get $1,000+ in recurring ACH income each month for 3 months.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "After the third consecutive month",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.langleyfcu.org/get-rewarded",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "keep the account open and in good standing through the reward payout date"
+    }
+   },
+   "notes": "The terms say it's for people who got the mailer or email. Langley is a Virginia credit union. A Doctor of Credit reader says joining from another state works, but Langley's page doesn't say."
+  },
+  {
+   "id": "seed_20",
+   "institution": "ONE",
+   "bonus": 250,
+   "directDepositTotal": 500,
+   "daysToCompleteReq": 45,
+   "bonusTiming": "1 day after deposit",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "ended": true,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://thebonusstack.com/bonuses/onepay-checking-cashinstyle",
+    "bank": "https://www.onepay.com/banking",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Existing customers: Not eligible. Returning-Customer Eligibility: No"
+    }
+   },
+   "notes": "Gone. ONE is now OnePay, which has its own listing."
+  },
+  {
+   "id": "seed_21",
+   "institution": "Old National",
+   "bonus": 600,
+   "directDepositTotal": 12000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 120,
+   "minBalance": 500,
+   "keepOpenDays": 180,
+   "additionalRequirements": "3+ qualifying direct deposits totaling $12,000+ during the opening month and the next 3 calendar months; $50 opening deposit; positive balance at payout. Online opening for IA, IL, IN, KY, MI, MN, ND, TN, WI residents. Lower tier: $300 for 3+ DDs totaling $3,500.",
+   "avoidFees": "$500 DD/month, $500 daily balance, $1,500 combined, 15 debit transactions",
+   "bonusTiming": "Between day 121 and 140 after opening",
+   "fee": {
+    "monthly": 6.95,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 36,
+   "churnable": true,
+   "states": [
+    "IA",
+    "IL",
+    "IN",
+    "KY",
+    "MI",
+    "MN",
+    "ND",
+    "TN",
+    "WI"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://go.oldnational.com/checking-offer-2026/",
+    "read": "2026-12-05"
+   },
+   "notes": "Lower tier: $300 for 3 direct deposits totaling $3,500. Residents of other states can open at a branch."
+  },
+  {
+   "id": "seed_22",
+   "institution": "PMCU",
+   "bonus": 300,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "additionalRequirements": "E statements / Activate Debit card",
+   "avoidFees": "No Fees",
+   "bonusTiming": "About 60 days",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 3,
+   "churnable": true,
+   "expires": "2024-12-31",
+   "ended": true,
+   "needsVerification": true,
+   "source": {
+    "bank": "https://pmcu.org/holiday-bonus",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Existing members must not have had an open checking account within the last 90 days to qualify for this promotion."
+    }
+   },
+   "notes": "Ended 12/31/24."
+  },
+  {
+   "id": "seed_23",
+   "institution": "PNC",
+   "bonus": 400,
+   "directDepositTotal": 5000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "minBalance": 2000,
+   "minBalDays": 110,
+   "keepOpenDays": 150,
+   "additionalRequirements": "Virtual Wallet with Performance Select; qualifying direct deposits totaling $5,000 into Spend within 60 days. Lower tier: Virtual Wallet $100 for $500 DD. Not if existing PNC consumer checking, closed a PNC account in 12 months, or got a PNC checking promo in 24 months.",
+   "avoidFees": "$500 Minimum Daily Balance",
+   "bonusTiming": "60 to 90 days after all conditions are met",
+   "fee": {
+    "monthly": 25,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2027-01-07",
+   "source": {
+    "bank": "https://www.pnc.com/en/personal-banking/banking/checking/bonus-offer.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "The eligible account must remain open to receive the reward."
+    }
+   },
+   "notes": "Lower tier: Virtual Wallet, $100 for $500 in direct deposits. Transfers between people don't count. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "seed_24",
+   "institution": "PSCU",
+   "bonus": 100,
+   "directDepositTotal": 30,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 0,
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 60 days of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 3,
+   "churnable": true,
+   "states": [
+    "IN"
+   ],
+   "checked": "2026-12-05",
+   "source": {
+    "bank": "https://www.mypscu.com/refer-a-friend/",
+    "read": "2026-12-05",
+    "quotes": {
+     "bonus": "you'll BOTH walk away with $100",
+     "bonusTiming": "$100 bonus within 60 days of the account opening",
+     "monthsTillReopen": "Existing or former members with account closed within 90 days are not eligible.",
+     "reopenRule": "Existing or former members with account closed within 90 days are not eligible."
+    }
+   },
+   "notes": "A referral offer: a current member has to refer you, and each of you gets $100. A loan or a Visa card works in place of direct deposit. Former members can get it again 90 days after closing.",
+   "additionalRequirements": "Referral from a current member (code REFER100). Open checking with a debit card plus one of: recurring direct deposit, a loan or a Visa card. Membership: live or work in Allen or Huntington County, Indiana, a family member who belongs, or a listed employer."
+  },
+  {
+   "id": "seed_25",
+   "institution": "Park National Bank",
+   "bonus": 300,
+   "directDepositTotal": 1000,
+   "avoidFees": "$10 a month, waived with $500 direct deposit a month or $1,000 average balance (VIP Checking)",
+   "fee": {
+    "monthly": 10,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "deposit",
+      "amount": 500,
+      "kind": "total"
+     },
+     {
+      "type": "balance",
+      "amount": 1000,
+      "kind": "average"
+     }
+    ]
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-11-14",
+   "ended": true,
+   "needsVerification": true,
+   "newOfferChecked": "2026-12-05",
+   "source": {
+    "bank": "https://parknationalbank.com/vipoffer/",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Limit one bonus per customer."
+    }
+   },
+   "notes": "Ended 11/14/26."
+  },
+  {
+   "id": "seed_26",
+   "institution": "SoFi",
+   "bonus": 400,
+   "directDepositTotal": 5000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 25,
+   "keepOpenDays": 0,
+   "additionalRequirements": "SoFi Checking and Savings opened online; first eligible direct deposit by 12/31/26; $5,000+ eligible direct deposits over the 25 days after the first deposit. Tiers: $50 for $1,000-$4,999. Only for members who never set up direct deposit with SoFi.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 7 business days of completing requirements",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.sofi.com/banking/checking-offer/",
+    "read": "2026-12-05"
+   },
+   "notes": "Lower tier: $50 for $1,000 to $4,999. The 25 days run from the first direct deposit, which has to arrive by 12/31/26."
+  },
+  {
+   "id": "seed_27",
+   "institution": "Truist",
+   "bonus": 500,
+   "directDepositTotal": 2000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 120,
+   "minBalance": 500,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Truist One Checking with promo code at opening; within 120 days: 2+ qualifying direct deposits totaling $2,000+ and 20+ qualifying debit card purchases. Residents of AL AR FL GA IN KY MD MS NC NJ OH PA SC TN TX VA WV DC. Not if you closed a Truist personal checking on or after 7/14/25.",
+   "avoidFees": "$500 DD per cycle, $500 combined balance, Truist credit card/loan, under 25 or 62+",
+   "bonusTiming": "Within 10 business days after requirements are verified",
+   "fee": {
+    "monthly": 12,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IN",
+    "KY",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "OH",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WV",
+    "DC"
+   ],
+   "expires": "2027-02-02",
+   "source": {
+    "bank": "https://www.truist.com/checking/lp/promos/checking-promo",
+    "read": "2026-12-05"
+   },
+   "notes": "The page says once per checking account and per client, which may mean once ever. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "seed_28",
+   "institution": "U.S. Bank",
+   "bonus": 450,
+   "directDepositTotal": 8000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 90,
+   "minBalance": 1500,
+   "keepOpenDays": 0,
+   "additionalRequirements": "U.S. Bank Smartly Checking via the promo page; fund $25 within 60 days; enroll in mobile/online banking within 90 days; 2+ direct deposits totaling $8,000+ within 90 days. Tiers $250 ($2,000-$4,999), $350 ($5,000-$7,999). Not if you had U.S. Bank checking or a checking bonus in the last 12 months.",
+   "avoidFees": "$1,500 monthly DD, $1,500 avg balance, Smartly Visa card, age 13-24 or 65+",
+   "bonusTiming": "Within 30 days after all requirements",
+   "fee": {
+    "monthly": 12,
+    "graceMonths": 2,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 1500,
+      "kind": "average"
+     },
+     {
+      "type": "deposit",
+      "amount": 1000,
+      "kind": "total"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-06-01",
+   "source": {
+    "bank": "https://www.usbank.com/splash/checking/2026-q4-digital-checking-offer.html",
+    "read": "2026-12-05"
+   },
+   "notes": "May not be available outside U.S. Bank's branch area. Doctor of Credit says New York and Florida are excluded. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "seed_29",
+   "institution": "US Federal Credit Union",
+   "bonus": 150,
+   "directDepositTotal": 120,
+   "nbDeposits": 12,
+   "daysToCompleteReq": 180,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Set up direct deposit and e-statements; keep both for 6 months. Membership: Lake or Porter County, Indiana only.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "6 months after the first direct deposit",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "states": [
+    "IN"
+   ],
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/in-in-branch-only-us-1364-federal-credit-union-100-checking-50-bonuses/",
+    "bank": "https://www.usfederalcu.org/services/convenience-services/promotions",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "Must have accounts open for 6 months while receiving direct deposit to receive full amount."
+    }
+   },
+   "notes": "The bank's page doesn't say how much the direct deposit must be, or when the offer ends."
+  },
+  {
+   "id": "seed_30",
+   "institution": "Upgrade",
+   "bonus": 200,
+   "directDepositTotal": 1000,
+   "daysToCompleteReq": 45,
+   "avoidFees": "No Fees",
+   "bonusTiming": "30 days of requirements",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "ended": true,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://bankbonus.com/promotions/upgrade/rewards-checking-200-bonus/",
+    "bank": "https://www.upgrade.com/rewards-checking/bonus",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "If you have previously opened a checking account through Upgrade … you are not eligible for this welcome bonus offer."
+    }
+   },
+   "notes": "Upgrade's bonus page shows no sign-up bonus now."
+  },
+  {
+   "id": "seed_31",
+   "institution": "Wells Fargo",
+   "bonus": 325,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 120,
+   "additionalRequirements": "Everyday Checking with offer code by 1/13/27, $25 opening deposit; $1,000+ qualifying direct deposits within 90 calendar days. Not if you got a Wells Fargo consumer checking bonus in the past 12 months.",
+   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 relationship balances, age 17-24",
+   "bonusTiming": "Within 30 calendar days after requirements",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-01-13",
+   "source": {
+    "bank": "https://accountoffers.wellsfargo.com/checkingoffer/",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "Your new account must stay open through the time we attempt to deposit the bonus."
+    }
+   },
+   "notes": "Uses the same account as Wells Fargo's $500 offer, so only one of the two can be used. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "seed_32",
+   "institution": "Wings",
+   "bonus": 300,
+   "directDepositTotal": 3500,
+   "daysToCompleteReq": 60,
+   "additionalRequirements": "5 Debit transactions, each above $25",
+   "avoidFees": "No Fees",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-06-30",
+   "ended": true,
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.wingscu.com/wings26",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Cannot have previously received a new account bonus as a primary or joint applicant."
+    }
+   },
+   "notes": "Ended 6/30/26. It was for some counties in FL, GA, MI, MN and WI."
+  },
+  {
+   "id": "seed_33",
+   "institution": "Northwest Bank",
+   "bonus": 400,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Affinity Checking (no fee) with promo code GET400 by 12/31/26; $1,000+ direct deposits within a single statement cycle within the first 3 statement cycles. Not for existing Northwest checking customers or anyone who closed one in the last 12 months.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Typically within 30 days after the qualifying statement cycle",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "NY",
+    "OH",
+    "IN",
+    "PA"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://dxp-prod.northwest.bank/personal/checking/get-400/",
+    "read": "2026-12-05"
+   },
+   "notes": "The $25 fee for closing within 180 days is from the fee schedule, by way of Doctor of Credit. The account has to be open when the bonus is paid."
+  },
+  {
+   "id": "sheet-offer-r38",
+   "institution": "Associated Bank",
+   "bonus": 400,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 5000,
+   "minBalDays": 60,
+   "keepOpenDays": 365,
+   "additionalRequirements": "New personal checking opened and funded by 12/31/26; recurring direct deposits totaling $500+ within 90 days; bonus by average daily balance across eligible deposit accounts on days 31-90: $300 for $1,000-$4,999, $400 for $5,000-$9,999, $600 for $10,000+. Online applicants: IA IL IN KS MI MN MO NE OH WI. Not if you got a personal checking bonus in 24 months or had Associated checking in 12 months.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 120 days of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "states": [
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "OH",
+    "WI"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.associatedbank.com/checking-account-bonus-offer-promotion",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "If the account is closed within 12 months, Associated Bank reserves the right to deduct the monetary bonus.",
+     "reopenRule": "Offer not available for customers who have received a new personal checking account monetary bonus within the last 24 months"
+    }
+   },
+   "notes": "Tiers by average balance on days 31 to 90: $300 at $1,000, $400 at $5,000, $600 at $10,000. The $400 tier is listed. The bonus can be taken back if the account closes within 12 months."
+  },
+  {
+   "id": "sheet-offer-r40",
+   "institution": "Associated Bank",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 5000,
+   "minBalDays": 60,
+   "keepOpenDays": 365,
+   "additionalRequirements": "Business Balanced Checking: deposit $5,000 new money within 30 days and keep a $5,000 daily balance days 31-90 ($100 tier: Access, $2,000; $750 tier: Choice, $20,000). Keep open 12 months.",
+   "avoidFees": "$5,000 average monthly balance",
+   "bonusTiming": "Within 120 days of opening",
+   "fee": {
+    "monthly": 20,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "states": [
+    "IA",
+    "IL",
+    "IN",
+    "KS",
+    "MI",
+    "MN",
+    "MO",
+    "NE",
+    "OH",
+    "WI"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.associatedbank.com/businesschecking",
+    "read": "2026-12-05"
+   },
+   "notes": "The $5,000 has to be new money, from any source. The bonus can be taken back if the account closes within 12 months."
+  },
+  {
+   "id": "sheet-offer-r42",
+   "institution": "Bank of America",
+   "bonus": 500,
+   "directDepositTotal": 10000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 500,
+   "keepOpenDays": 150,
+   "additionalRequirements": "New Bank of America Advantage Banking checking opened through the offer page by 1/31/27; Qualifying Direct Deposits in the first 90 days: $100 for $2,000, $300 for $5,000, $500 for $10,000+. New checking customers only.",
+   "avoidFees": "$4.95 / $500 minimum daily balance",
+   "bonusTiming": "Within 60 days after the 90-day deposit period",
+   "fee": {
+    "monthly": 12,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-01-31",
+   "source": {
+    "bank": "https://promotions.bankofamerica.com/en/offers/2026t3unauth",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer is limited to individuals who have not owned or co-owned a Bank of America personal checking account within the last twelve (12) months."
+    }
+   },
+   "notes": "Lower tiers: $100 at $2,000 and $300 at $5,000. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "sheet-offer-r44",
+   "institution": "Bank of America",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 5000,
+   "minBalDays": 60,
+   "keepOpenDays": 150,
+   "additionalRequirements": "Business Advantage Fundamentals. Deposit $5,000 new money within 30 days and keep a $5,000 daily balance ($750 tier for $15k).",
+   "avoidFees": "No fee for 12 months",
+   "bonusTiming": "Day 91 to 150",
+   "fee": {
+    "monthly": 16,
+    "graceMonths": 12,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://promotions.bankofamerica.com/smallbusiness/biz2toffer",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "you are not eligible for this offer if you were an owner or signer on a Bank of America Business Advantage Banking account within the last twelve (12) months."
+    }
+   },
+   "notes": "The $5,000 has to be new money, from any source. Doctor of Credit gives the hold (days 31 to 90) and the $16 monthly fee after the first 12 months. Nationwide, online only."
+  },
+  {
+   "id": "sheet-offer-r47",
+   "institution": "BMO",
+   "bonus": 600,
+   "directDepositTotal": 6000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 6,
+   "daysToCompleteReq": 210,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Smart Advantage Checking (no fee) opened 9/9/26 to 12/15/26; $1,000+ qualifying direct deposits each month; $100 per month for up to 6 months, tracking from the first of the month after opening. Residents of AZ CA CO FL IA IL IN MN NM NV OR UT WA WI. Not for existing BMO personal checking clients or anyone who closed one in 12 months.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "$100 about 10 days after each qualifying month",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AZ",
+    "CA",
+    "CO",
+    "FL",
+    "IA",
+    "IL",
+    "IN",
+    "MN",
+    "NM",
+    "NV",
+    "OR",
+    "UT",
+    "WA",
+    "WI"
+   ],
+   "expires": "2026-12-15",
+   "source": {
+    "bank": "https://www.bmo.com/en-us/main/personal/checking-accounts/digital-offer/",
+    "read": "2026-12-05"
+   },
+   "notes": "Paid month by month, so a month without $1,000 in direct deposits only loses that month's $100."
+  },
+  {
+   "id": "sheet-offer-r49",
+   "institution": "BMO",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 4000,
+   "minBalDays": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Have $4,000 in the account on day 30 and keep it through days 31 to 90 ($750, $1,000 or $1,500 at $25,000, $50,000 or $100,000).",
+   "avoidFees": "No fees with $100 balance",
+   "bonusTiming": "Within 14 days after day 90",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 3,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 100,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 50,
+    "earlyCloseDays": 90
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-02-01",
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.bmo.com/en-us/main/business-banking/bank-accounts/bb-checking-offer/",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "You are not eligible for the business checking cash bonus if you have an existing BMO business checking account or have closed a BMO business checking account within the past 12 months, using the same Taxpayer Identification Number (TIN)/Employer Identification Number (EIN)/Social Security Number (SSN) as the new account."
+    }
+   },
+   "notes": "The $400 needs $4,000 on day 30, kept through day 90. The fees are from a May 2026 write-up: $50 for closing within 90 days, and a monthly fee waived for the first 3 months. BMO's page doesn't confirm them."
+  },
+  {
+   "id": "sheet-offer-r54",
+   "institution": "Flagstar",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "minBalance": 5000,
+   "minBalDays": 30,
+   "keepOpenDays": 180,
+   "additionalRequirements": "In branch only (MI, IN, OH): $5,000 in deposits and 10 qualifying transactions within 90 days. Keep open 180 days.",
+   "bonusTiming": "91-100 days after opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "once",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "states": [
+    "MI",
+    "IN",
+    "OH"
+   ],
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/mi-in-oh-in-branch-flagstar-bank-500-business-checking-bonus/",
+    "bank": "https://www.flagstar.com/small-business/bank/business-checking.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "This offer is limited to one bonus per customer."
+    }
+   },
+   "notes": "In branch, and it asks for more business documents than most. Only Doctor of Credit lists it. Close within 180 days and you repay the $500 plus a closing fee it doesn't state."
+  },
+  {
+   "id": "sheet-offer-r61",
+   "institution": "Huntington",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 5000,
+   "minBalDays": 30,
+   "keepOpenDays": 90,
+   "additionalRequirements": "Unlimited Business Checking with promo code; $5,000+ new money within 60 days; keep open 90 days. ($1,000 tier: Unlimited Plus with $20,000 new money held 60 days.) New business checking customers; not if closed a Huntington checking in 12 months; one cash incentive per 24 months.",
+   "avoidFees": "$10,000 deposit relationship balance or a qualifying personal checking",
+   "bonusTiming": "Within 14 days of meeting requirements",
+   "fee": {
+    "monthly": 20,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 10000,
+      "kind": "daily"
+     },
+     {
+      "type": "product",
+      "text": "a personal Huntington account"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AL",
+    "AR",
+    "CO",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "NC",
+    "OH",
+    "OK",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "WV",
+    "WI"
+   ],
+   "expires": "2027-02-11",
+   "source": {
+    "bank": "https://www.huntington.com/business-banking-promotions-offers",
+    "read": "2026-12-05"
+   },
+   "notes": "The page states no hold on the $5,000. Keeping it until day 90 is assumed to be safe."
+  },
+  {
+   "id": "sheet-offer-r62",
+   "institution": "IMCU",
+   "bonus": 200,
+   "directDepositTotal": 800,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 365,
+   "additionalRequirements": "Only for existing IMCU members with an active HSA. Promo code HSA200: two payroll direct deposits of $400+ each; keep the account open 1 year.",
+   "avoidFees": "No monthly fee on free checking",
+   "bonusTiming": "After 2 payrolls post",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/in-indiana-members-credit-union-200-checking-bonus/",
+    "bank": "https://www.imcu.com/special-member-offer",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "Account must remain open at least 1 year or bonus will be debited at closing.",
+     "additionalRequirements": "Must be an IMCU member with an active Health Savings Account (HSA)."
+    }
+   },
+   "notes": "Only for members who already have an active IMCU health savings account. The page gives two end dates, 9/30/26 and 2/28/27. The bonus is taken back if the account closes within a year."
+  },
+  {
+   "id": "sheet-offer-r63",
+   "institution": "Jovia",
+   "bonus": 150,
+   "directDepositTotal": 1500,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "First-time Jovia Go Green or CareFree Checking; recurring direct deposit of $500+ credited 3 times within 90 days; paperless statements; online and mobile banking. Members with current or prior Jovia checking aren't eligible.",
+   "avoidFees": "No monthly fee (CareFree or Go Green Checking)",
+   "bonusTiming": "30 days after requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "states": [
+    "NY"
+   ],
+   "source": {
+    "bank": "https://www.jovia.org/promotions",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Members with current or prior checking accounts are not eligible for the cash bonus."
+    }
+   },
+   "notes": "Membership is for people who live, work, worship or study in Nassau or Suffolk County, New York, or have a family member who belongs."
+  },
+  {
+   "id": "sheet-offer-r65",
+   "institution": "KeyBank",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 5000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Basic Business or Business Reward Checking opened with a banker by 12/18/26; $5,000+ deposits within 30 days; $5,000 minimum daily balance for the first 90 days. Only with a personalized $500 offer letter from KeyBank; entity with no KeyBank business account in 12 months.",
+   "avoidFees": "$1,000 average ledger balance",
+   "bonusTiming": "Within 60 days of meeting requirements",
+   "fee": {
+    "monthly": 5,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 1000,
+      "kind": "average"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-18",
+   "source": {
+    "bank": "https://www.key.com/small-business/promo/bb-500-offer.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer is only available if the business entity (SSN/EIN) has not had a KeyBank business checking or KeyBank business savings account during the past 12 months."
+    }
+   },
+   "notes": "Only for businesses that got KeyBank's offer letter in the mail."
+  },
+  {
+   "id": "sheet-offer-r68",
+   "institution": "Notre Dame FCU",
+   "bonus": 200,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 30,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Direct deposits of at least $1,000 per month (paycheck, pension or government benefits), with the offer card or online form completed.",
+   "avoidFees": "No monthly fee and no closing fee",
+   "bonusTiming": "First week of the month after 30 days of completing requirements",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/in-only-notre-dame-federal-credit-union-200-checking-bonus/",
+    "bank": "https://notredamefcu.com/directdepositoffer",
+    "read": "2026-12-05"
+   },
+   "notes": "The page asks for $1,000 or more a month in direct deposits but doesn't say for how many months. One month is listed. The bonus is taken back if the account closes within 6 months."
+  },
+  {
+   "id": "sheet-offer-r69",
+   "institution": "Novo",
+   "business": true,
+   "bonus": 300,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "minBalance": 5000,
+   "minBalDays": 95,
+   "keepOpenDays": 0,
+   "bonusTiming": "Within 30 days after requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.novo.co/legal/novo-promo-code-terms-and-conditions",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Each business may receive the Promo Bonus only once even if it opens another Novo Checking account or uses a different Promo Code."
+    }
+   },
+   "notes": "Novo's terms page now shows a $50 offer ($100 kept for 30 days, ends 12/31/26). The terms of the $300 version weren't found."
+  },
+  {
+   "id": "sheet-offer-r74",
+   "institution": "ProFed",
+   "bonus": 150,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "minBalance": 30,
+   "keepOpenDays": 90,
+   "additionalRequirements": "New ProFed member with code SWITCH; $5 savings deposit plus checking with $25 opening deposit (or a $25 Great Start Savings certificate); open and in good standing 90 days. Current members don't qualify.",
+   "bonusTiming": "After the account has been open 90 days",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "states": [
+    "IN"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://profedcu.org/switch",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "Account must be open 90 days and in good standing.",
+     "reopenRule": "Current members do not qualify."
+    }
+   },
+   "notes": "For Indiana residents or current members' families. Only current members are ruled out."
+  },
+  {
+   "id": "sheet-offer-r75",
+   "institution": "PSECU",
+   "bonus": 300,
+   "directDepositTotal": 1000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "daysToCompleteReq": 100,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New PSECU membership started 1/1/26 to 12/31/26 with promo code 2026PROMO; open savings and checking; two qualifying payroll direct deposits of $500+ each within 100 days. Not current members, not if you closed an account in 12 months, not if you ever got a PSECU new member bonus.",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 145 days of membership",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://go.psecu.com/promo",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "You are not eligible to receive this bonus if you ever received any new member incentive bonus from PSECU, regardless of when the prior bonus was awarded."
+    }
+   },
+   "notes": "Any U.S. resident can join. Once ever."
+  },
+  {
+   "id": "sheet-offer-r76",
+   "institution": "Regions",
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 1000,
+   "minBalDays": 1,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Register on Regions' switch page before opening (same email); open a new LifeGreen checking; enroll in online banking and make $1,000 in new-to-Regions deposits within 60 days. Regions states: AL AR FL GA IL IN IA KY LA MS MO NC SC TN TX.",
+   "avoidFees": "$8 a month with online statements, waived with a $500 direct deposit or $1,500 average balance (LifeGreen Checking)",
+   "fee": {
+    "monthly": 8,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "deposit",
+      "amount": 500,
+      "kind": "total"
+     },
+     {
+      "type": "balance",
+      "amount": 1500,
+      "kind": "average"
+     }
+    ],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": false,
+   "states": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "IA",
+    "KY",
+    "LA",
+    "MS",
+    "MO",
+    "NC",
+    "SC",
+    "TN",
+    "TX"
+   ],
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.regions.com/promo/switch-to-regions-checking",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Persons who had a personal Regions checking account within one year prior to new account opening are ineligible",
+     "directDepositTotal": "Make $1,000 in total deposits that post to your account within 60 days of account opening."
+    }
+   },
+   "notes": "Regions' page asks for a personal 10-digit code, so this looks like it's only for people who were invited. Terms are from Doctor of Credit's copy. The $1,000 can come from any source. $25 if closed within 180 days."
+  },
+  {
+   "id": "sheet-offer-r78",
+   "institution": "Star Financial",
+   "bonus": 300,
+   "directDepositTotal": 500,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 61,
+   "keepOpenDays": 0,
+   "additionalRequirements": "STAR checking with offer code STAR300; e-Statements; $500+ direct deposit in the qualifying cycle and 5+ debit card transactions each statement cycle. Existing STAR clients not eligible; one per household.",
+   "avoidFees": "$5.95 a month, waived with 5 debit card transactions a month, $1,500 minimum or $5,000 average balance (Basic Checking)",
+   "bonusTiming": "61-120 days after opening",
+   "fee": {
+    "monthly": 5.95,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "purchases",
+      "count": 5
+     },
+     {
+      "type": "balance",
+      "amount": 1500,
+      "kind": "daily"
+     },
+     {
+      "type": "balance",
+      "amount": 5000,
+      "kind": "average"
+     }
+    ],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "states": [
+    "IN"
+   ],
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.starfinancial.com/star300",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Limit one offer per household."
+    }
+   },
+   "notes": "STAR's offer page was gone when last read. One bonus per household. A post on the 2025 version says Indiana only, with a $25 fee for closing within 180 days."
+  },
+  {
+   "id": "sheet-offer-r79",
+   "institution": "Truist",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 2500,
+   "minBalDays": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Simple Business Checking. Deposit $2,500 new money within 30 days and keep it through day 90 ($800 tier for $10,000).",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 10 business days after day 90",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AL",
+    "AR",
+    "FL",
+    "GA",
+    "IN",
+    "KY",
+    "MD",
+    "MS",
+    "NC",
+    "NJ",
+    "OH",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WV",
+    "DC"
+   ],
+   "expires": "2027-03-24",
+   "source": {
+    "bank": "https://www.truist.com/small-business/lp/promos/banking/checking-offer2",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "To be considered a new business checking client, the business cannot have an existing Truist business checking account or have closed a business checking account with Truist within 365 days prior to the promotion start date"
+    }
+   },
+   "notes": "The money can come from anywhere. $800 tier: $10,000. The bonus is lost if the account closes before it's paid."
+  },
+  {
+   "id": "offer_1795618439_n4ak",
+   "institution": "Fifth Third",
+   "bonus": 450,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 5000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New Momentum or Preferred checking by 3/31/2027. $300 for payroll or government direct deposits totaling $500+ within 90 days. Another $150 for raising total Fifth Third deposit balances by $5,000+ in new money within 45 days of redeeming the offer code and keeping it 90 days (needs the $300 too). Not if you own a Fifth Third deposit account or closed one within the last 13 months; one promo per year.",
+   "avoidFees": "No monthly fee; no early closure fee",
+   "bonusTiming": "Within 10 business days after requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 13,
+   "churnable": true,
+   "states": [
+    "OH",
+    "IN",
+    "KY",
+    "MI",
+    "NC",
+    "FL",
+    "GA",
+    "TN",
+    "SC",
+    "WV",
+    "IL"
+   ],
+   "expires": "2027-03-31",
+   "source": {
+    "bank": "https://www.53.com/content/fifth-third/en/mkg/checking-offer.html",
+    "read": "2026-12-05"
+   },
+   "notes": "Two parts: $300 for direct deposit, and $150 more for $5,000 in new money kept for 90 days. The states are from Wallet Hacks. The account has to be open when the bonus is paid."
+  },
+  {
+   "id": "doc_keypoint_20261128",
+   "institution": "KeyPoint Credit Union",
+   "bonus": 300,
+   "directDepositTotal": 6000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 6,
+   "daysToCompleteReq": 240,
+   "keepOpenDays": 270,
+   "additionalRequirements": "Money4Me Checking with promo code NM26 at opening; $10 opening deposit; KeyPoint membership. Recurring direct deposit of $1,000+ per month (salary, pension, Social Security or government benefits; transfers and P2P don't count) set up within 60 days; $50 paid for each consecutive month, up to 6 months. A break in direct deposit forfeits the rest. New members only: no KeyPoint account in the previous two years. Age 18+. Open outside California by joining the Financial Fitness Association during sign-up, which KeyPoint arranges at no cost (KeyPoint's membership page lists this route with no state limit). eStatements avoid a $2 paper statement fee.",
+   "bonusTiming": "$50 a month; all paid within 9 months of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "doc": "https://www.doctorofcredit.com/ca-only-keypoint-credit-union-200-checking-bonus/",
+    "bank": "https://kpcu.com/Checking/Money4Me",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Available for new members only—person opening Money4Me account must not have had any account with KeyPoint in the previous two years."
+    }
+   },
+   "notes": "A California credit union, but its membership page lets anyone join through the Financial Fitness Association. A missed month ends the rest of the payments. Doctor of Credit describes a different $300 offer, and says KeyPoint is strict about ChexSystems."
+  },
+  {
+   "id": "rev_20261205_republic",
+   "institution": "Republic Bank",
+   "bonus": 400,
+   "directDepositTotal": 300,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New personal checking with promo code ADV; within 90 days 3+ ACH credits (direct deposits) and 10+ point-of-sale transactions. No existing Republic personal checking relationship.",
+   "bonusTiming": "Once all activities are done",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "states": [
+    "FL",
+    "IN",
+    "KY",
+    "OH",
+    "TN"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.republicbank.com/start-here/",
+    "read": "2026-12-05",
+    "quotes": {
+     "directDepositTotal": "(3) or more ACH credits (direct deposits)",
+     "reopenRule": "applicants opening a personal checking account cannot have any existing personal checking account relationship"
+    }
+   },
+   "notes": "The page gives no amount for each ACH credit. Earlier fine print said at least $100, so three of $100 are listed. The states are from Doctor of Credit."
+  },
+  {
+   "id": "rev_20261205_first_commonwealth",
+   "institution": "First Commonwealth Bank",
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 2000,
+   "minBalDays": 1,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New Hometown Checking Plus or Premium with promo code FCB400 by 12/31/26; 10+ qualifying debit card purchases and $2,000+ cumulative deposits within 60 days ($200 for any checking with just the 10 purchases). PA, OH, IN, KY, WV markets; Indiana residents open in person or by phone (online is PA, OH, some KY).",
+   "avoidFees": "$1,000 monthly deposits or $5,000 relationship balance",
+   "bonusTiming": "Accounts opened in December: credited by 3/15/27",
+   "fee": {
+    "monthly": 10,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "deposit",
+      "kind": "total",
+      "amount": 1000
+     },
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 5000,
+      "combined": true
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": false,
+   "states": [
+    "PA",
+    "OH",
+    "IN",
+    "KY",
+    "WV"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.fcbanking.com/checking-promotion/",
+    "read": "2026-12-05"
+   },
+   "notes": "The $2,000 can come from another bank, so no paycheck is needed. The page also says one checking reward per customer, which may mean once ever."
+  },
+  {
+   "id": "rev_20261205_first_commonwealth_business",
+   "institution": "First Commonwealth Bank",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 5000,
+   "minBalDays": 1,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New business checking with promo code FCBIZ2 by 12/29/26; 10+ qualifying transactions and $5,000+ new-money deposits within 60 days ($300 for $3,000). Business EIN with no FCB checking. PA, OH, IN, KY, WV markets.",
+   "bonusTiming": "Within 120 days of opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": true,
+   "states": [
+    "PA",
+    "OH",
+    "IN",
+    "KY",
+    "WV"
+   ],
+   "expires": "2026-12-29",
+   "source": {
+    "bank": "https://www.fcbanking.com/fcbiz/",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "If the business EIN (employer identification number) used to open the new account has an existing checking account at the time of account opening, they will not be eligible for the offer."
+    }
+   },
+   "notes": "Lower tier: $300 for $3,000. Only businesses with an open First Commonwealth checking account are ruled out."
+  },
+  {
+   "id": "rev_20261205_wells_fargo_business",
+   "institution": "Wells Fargo",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "minBalance": 2500,
+   "minBalDays": 30,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Initiate Business Checking. Deposit new money so the balance on day 30 is $2,500 ($550 for $10k, $825 for $25k), keep it through day 60, and make 5 qualifying transactions.",
+   "avoidFees": "$2,000 daily balance",
+   "bonusTiming": "Within 30 days after day 60",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 2000,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2027-01-13",
+   "source": {
+    "bank": "https://accountoffers.wellsfargo.com/businesscheckinga/",
+    "read": "2026-12-05"
+   },
+   "notes": "Higher tiers: $550 at $10,000 and $825 at $25,000. One bonus per business in 24 months. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "rev_20261205_chase_business",
+   "institution": "Chase",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 10000,
+   "minBalDays": 30,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Chase Business Complete Checking with the offer code by 1/21/2027. Deposit $10,000+ new money within 30 days of enrollment and keep it through day 60 ($400 tier: $2,000). 5 qualifying transactions (debit purchases, QuickDeposit, ACH credits, wires, bill pay, QuickAccept) within 90 days. Not for existing Chase business checking customers; one business checking offer every two years from the last enrollment.",
+   "avoidFees": "$15 waived with a $2,000 minimum daily balance",
+   "bonusTiming": "Within 15 business days",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 2000,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "opened",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2027-01-21",
+   "source": {
+    "bank": "https://www.chase.com/business/offers/business-checking",
+    "read": "2026-12-05",
+    "quotes": {
+     "keepOpenDays": "Account must stay open for six months, otherwise bonus is forfeited."
+    }
+   },
+   "notes": "Lower tier: $400 for $2,000. The bonus is taken back if the account closes within 6 months. Fine print from Doctor of Credit."
+  },
+  {
+   "id": "rev_20261205_us_bank_business",
+   "institution": "U.S. Bank",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 5000,
+   "minBalDays": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Business Essentials, code Q4DIG26: deposit $5,000 new money within 30 days, keep it through day 60, and make 6 qualifying transactions within 60 days ($1,200 tier: Platinum, $25,000).",
+   "avoidFees": "No Fees",
+   "bonusTiming": "Within 30 days after the month-end requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-01-13",
+   "source": {
+    "bank": "https://www.usbank.com/splash/business-checking/business-checking-promo-card.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Existing businesses with a business checking account or had one closed within the past 12 months, do not qualify."
+    }
+   },
+   "notes": "The account has to be open, with money in it and still the same type, when the bonus is paid."
+  },
+  {
+   "id": "rev_20261205_citi_new_money",
+   "institution": "Citi",
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 45,
+   "minBalance": 30000,
+   "minBalDays": 45,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New Citi Regular Checking opened by 1/11/27 and enrolled the same day through citi.com/getchecking. Fund $30,000+ in Qualifying New Funds within 45 days across that checking and a new Citi Savings opened by day 45; keep it from day 46 through day 90. Tiers: $500 at $30k, $2,000 at $200k, $4,000 at $1M. Not if you owned a Citi consumer checking account in the last 365 days. Only one new-to-Citi checking offer pays.",
+   "bonusTiming": "Between day 90 and 120 after opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "monthsTillReopen": 12,
+   "churnable": false,
+   "expires": "2027-01-11",
+   "source": {
+    "bank": "https://banking.citi.com/cbol/OM/checking/tiered/featured-offers/default.htm",
+    "read": "2026-12-05"
+   },
+   "notes": "Can't be combined with Citi's direct deposit offer. Regular Checking has a monthly fee unless waived; see that listing. No early closing fee stated."
+  },
+  {
+   "id": "doc_huntington_platinum_20261205",
+   "institution": "Huntington",
+   "bonus": 600,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "minBalance": 25000,
+   "minBalDays": 1,
+   "keepOpenDays": 90,
+   "additionalRequirements": "Platinum Perks Checking: deposit $25,000+ new money (not already at Huntington) within 90 days; keep the account open 90 days. Not for current Huntington personal checking customers or anyone who closed one in the last 12 months.",
+   "avoidFees": "$25,000 total relationship balances",
+   "bonusTiming": "Within 14 days of meeting the requirements",
+   "fee": {
+    "monthly": 25,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 25000,
+      "combined": true
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "AL",
+    "AR",
+    "CO",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MI",
+    "MN",
+    "MS",
+    "MO",
+    "NC",
+    "OH",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "WV",
+    "WI"
+   ],
+   "expires": "2027-01-15",
+   "source": {
+    "bank": "https://huntington.com/checking-account-promotions-bonuses-offers",
+    "read": "2026-12-05"
+   },
+   "notes": "The page states no hold after the deposit, but the $25 monthly fee applies under $25,000. Can't be combined with the Perks offer. Huntington may limit bonuses to one in 24 months."
+  },
+  {
+   "id": "doc_wells_fargo_500_20261205",
+   "institution": "Wells Fargo",
+   "bonus": 500,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 120,
+   "additionalRequirements": "New consumer checking customers only (Everyday Checking online, any eligible checking in branch, offer code from the page). $1,000+ qualifying electronic deposits (ACH direct deposit, RTP/FedNow, some third-party payment credits) within 90 calendar days. Not if you got a Wells Fargo consumer checking bonus in the last 12 months.",
+   "avoidFees": "$500 qualifying electronic deposits, $1,500 daily balance, $5,000 relationship balances, age 17-24",
+   "bonusTiming": "Within 30 days of meeting the requirements",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "deposit",
+      "kind": "total",
+      "amount": 500
+     },
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 1500
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2027-01-12",
+   "source": {
+    "bank": "https://accountoffers.wellsfargo.com/welcomebonus/",
+    "read": "2026-12-05"
+   },
+   "notes": "Uses the same account as Wells Fargo's $325 offer, so only one of the two can be used. The account has to be open when the bonus is paid. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "doc_chase_900_20261205",
+   "institution": "Chase",
+   "bonus": 900,
+   "directDepositTotal": 100,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "minBalance": 15000,
+   "minBalDays": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Open Chase Total Checking and Chase Savings at the same time with the offer code by 1/27/2027. $300: any payroll, pension or government direct deposit to checking within 90 days of enrollment (no amount set). $200: $15,000+ new money into savings within 30 days, kept at $15,000 through day 90 from enrollment. $400 extra for doing both. Not if you have a Chase checking or savings, closed one within 90 days, or closed one negative within 3 years; one checking and one savings bonus every two years from the last coupon enrollment.",
+   "avoidFees": "Checking $15 waived with $500 a month in electronic deposits or a $1,500 daily balance; Savings $5 waived with a $300 daily balance; no fee for the first two statements",
+   "bonusTiming": "Within 15 days after requirements are met",
+   "fee": {
+    "monthly": 15,
+    "graceMonths": 2,
+    "avoid": [
+     {
+      "type": "deposit",
+      "kind": "total",
+      "amount": 500
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "opened",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 24,
+   "churnable": true,
+   "expires": "2027-01-27",
+   "source": {
+    "bank": "https://www.chase.com/personal/offers/checking-and-savings",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Keep in mind, you can receive only one new checking and one new savings account opening related bonus every two years from the last offer enrollment date and only one bonus per account."
+    }
+   },
+   "notes": "The direct deposit has no minimum, so $100 is listed. Can't be combined with Chase's $400 checking offer. No early closing fee (Doctor of Credit)."
+  },
+  {
+   "id": "doc_capital_one_savings_20261205",
+   "institution": "Capital One",
+   "bonus": 300,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 15,
+   "minBalance": 20000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "360 Performance Savings with code EARN1500: deposit $20,000+ new external money within 15 days of opening; keep it for 90 days after the 15-day funding period. Not if you had any Capital One 360 Performance Savings, 360 Savings, 360 Money Market, Savings Now or Confidence Savings account on or after 1/1/2024.",
+   "bonusTiming": "Within 60 days after requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "source": {
+    "bank": "https://www.capitalone.com/bank/earn1500/",
+    "read": "2026-12-05"
+   },
+   "notes": "Tiers: $75 at $5,000, $300 at $20,000, $750 at $50,000 and $1,500 at $100,000. The $300 tier is listed. Not paid if the account closes first."
+  },
+  {
+   "id": "doc_bask_20261205",
+   "institution": "Bask Bank",
+   "bonus": 300,
+   "directDepositTotal": 0,
+   "requiresMultipleDeposits": true,
+   "daysToCompleteReq": 180,
+   "minBalance": 10000,
+   "minBalDays": 180,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Open Bask Interest Checking and Interest Savings between 10/1/26 and 12/31/26. Each statement period for up to six: $10,000 average monthly balance in savings, $2,500+ qualifying automated deposits to checking posted by the 25th, and $100 minimum daily balance in checking. $50 a qualifying period.",
+   "bonusTiming": "End of each qualifying statement period",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://baskbank.com/more-ways",
+    "read": "2026-12-05"
+   },
+   "notes": "Recurring transfers from another bank count as the $2,500 a month, so no paycheck is needed. Not for anyone who had a Bask account in the 12 months before 10/1/26."
+  },
+  {
+   "id": "doc_chime_20261205",
+   "institution": "Chime",
+   "bonus": 350,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 34,
+   "keepOpenDays": 0,
+   "additionalRequirements": "First-time Chime account holders who open through Chime's offer page after an invitation from Chime. $200 for one qualifying direct deposit of $500+ within 34 days (activate the card within 14 days of it); up to $150 more as 10% back on purchases, capped $50 a month, for 90 days.",
+   "bonusTiming": "Within 7 days of the qualifying direct deposit",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2027-01-31",
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.chime.com/policies/newmemberofferv2",
+    "read": "2026-12-05"
+   },
+   "notes": "Only for people Chime invites by app, text, email or an ad. The $150 part needs about $1,500 in purchases."
+  },
+  {
+   "id": "doc_fourleaf_20261205",
+   "institution": "FourLeaf FCU",
+   "bonus": 350,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Open Free, Smart or Student Checking by 12/31/26 (membership and $5 savings required). A qualifying direct deposit of $500+ within 90 days pays $350. Keep monthly direct deposits for 12 months for $100 more and 24 months for another $100.",
+   "bonusTiming": "Within 60 days of the first qualifying direct deposit",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.fourleaffcu.com/free-checking-account/",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "You are only eligible for one (1) new checking account bonus offer."
+    }
+   },
+   "notes": "$350 is listed. Another $100 comes after 12 months of direct deposits and again after 24. Only payroll, pension or benefits count. Anyone can join. Once ever."
+  },
+  {
+   "id": "doc_verve_20261205",
+   "institution": "Verve CU",
+   "bonus": 400,
+   "directDepositTotal": 1000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "minBalance": 10000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New members (no Verve checking or membership share in 18 months), open by 12/31/26: $200 for $1,000+ ACH direct deposits within two full calendar months; $200 for a $10,000 average balance across deposit accounts for the first three full months. $5 membership share.",
+   "bonusTiming": "Within 30 days after each qualification period",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 90
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 18,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://verveacu.com/switch.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Bonus only available to new members who have not had a Verve Checking or Membership Share account within the past 18 months."
+    }
+   },
+   "notes": "Anyone can join through the American Consumer Council. A third $200 needs the $10,000 average for 12 months. $25 for closing within 90 days (Doctor of Credit)."
+  },
+  {
+   "id": "doc_state_bank_20261205",
+   "institution": "State Bank",
+   "bonus": 300,
+   "directDepositTotal": 100,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Cash Rewards Checking ($25 to open); set up direct deposit and receive one within 60 days. Individuals without a State Bank checking account; not with other checking offers.",
+   "avoidFees": "$500 daily balance or 3 free services a month",
+   "bonusTiming": "Within 30 days of meeting the requirements",
+   "fee": {
+    "monthly": 8,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "kind": "daily",
+      "amount": 500
+     }
+    ],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "states": [
+    "IN",
+    "OH",
+    "MI"
+   ],
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/in-oh-mi-state-bank-yourstatebank-300-checking-bonus/",
+    "bank": "https://www.yourstatebank.com/personal/bank/checking",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer available to individuals without an existing checking account at State Bank."
+    }
+   },
+   "notes": "State Bank's own page shows no terms, so these are Doctor of Credit's. One direct deposit of any amount counts, so $100 is listed. $25 for closing within 180 days."
+  },
+  {
+   "id": "doc_inova_20261205",
+   "institution": "INOVA FCU",
+   "bonus": 200,
+   "directDepositTotal": 200,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New INOVA checking account ($10 to open); one direct deposit of $200+ and 8 debit card transactions within 60 days. One per household; two checking bonuses per member lifetime. Membership required.",
+   "bonusTiming": "Within 14 days after requirements are met",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenLimit": 2,
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 3,
+   "churnable": true,
+   "states": [
+    "IN"
+   ],
+   "expires": "2027-12-31",
+   "source": {
+    "bank": "https://www.inovafederal.org/personal/personal-checking/financial-freedom.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer is not available to members whose checking accounts have been closed within previous 90 days ... Limit of two (2) checking account bonuses per member during the lifetime of membership."
+    }
+   },
+   "notes": "One bonus per household, and two in a lifetime. Anyone can join with a $5 donation to Elkhart River Restoration (Hustler Money Blog)."
+  },
+  {
+   "id": "doc_purdue_fcu_20261205",
+   "institution": "Purdue FCU",
+   "bonus": 400,
+   "directDepositTotal": 4000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 120,
+   "keepOpenDays": 180,
+   "additionalRequirements": "New to Purdue Federal, 18+, opening with a Lake or Porter County, Indiana zip (or LaPorte County membership). $4,000+ in ACH deposits within 120 days, paperless statements, $5 share and $25 to open. Bonus taken back if closed within 6 months.",
+   "bonusTiming": "Within 10 business days of finishing",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "churnable": false,
+   "states": [
+    "IN"
+   ],
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.creditdonkey.com/promotions/purdue-federal-credit-union/?offer=144130",
+    "bank": "https://www.purduefed.com/crown-point-welcome/checking-bonus-promo",
+    "read": "2026-12-05"
+   },
+   "notes": "Only for zip codes in Lake or Porter County, Indiana."
+  },
+  {
+   "id": "doc_pnc_business_20261205",
+   "institution": "PNC",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "minBalance": 2000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Business Checking or Business Checking Plus opened 10/1/26-12/31/26: $2,000 average ledger balance in each of the first three statement cycles and 10 qualifying transactions in that time. Annual revenue under $10 million. Not if any signer has PNC business checking, closed an account in the last 90 days, or got a promotional premium in the last 12 months.",
+   "bonusTiming": "Within 90 days after requirements are met",
+   "fee": {
+    "monthly": 12,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.pnc.com/en/small-business/campaigns/bus400offer.html",
+    "read": "2026-12-05"
+   },
+   "notes": "The monthly fee is $12 or $0 depending on activity the page doesn't list. The $1,000 tier is listed separately, and only one of the two can be used."
+  },
+  {
+   "id": "doc_pnc_business_1000_20261205",
+   "institution": "PNC",
+   "business": true,
+   "bonus": 1000,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 90,
+   "minBalance": 30000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Treasury Enterprise Plan or Analysis Business Checking opened 10/1/26-12/31/26: $30,000 average ledger balance in each of the first three statement cycles. Annual revenue under $10 million. Same signer exclusions as the $400 offer.",
+   "bonusTiming": "Within 90 days after requirements are met",
+   "fee": {
+    "monthly": 25,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.pnc.com/en/small-business/campaigns/bus1000offer.html",
+    "read": "2026-12-05"
+   },
+   "notes": "Only one of the two PNC business offers can be used. Analysis Checking costs $25 a month, less earnings credit. The Treasury plan is $50 or $0 by activity."
+  },
+  {
+   "id": "doc_old_national_business_20261205",
+   "institution": "Old National",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 4000,
+   "minBalDays": 60,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Access or Pro Access Business Banking opened at an Old National banking center 2/3/26-12/31/26 ($100 to open): deposit $4,000+ within 30 days and keep $4,000+ on days 31-90; enroll in Small Business Digital Banking and log in within 30 days. Transfers between Old National accounts don't count.",
+   "bonusTiming": "Day 100-120 after opening",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 36,
+   "churnable": true,
+   "states": [
+    "IA",
+    "IL",
+    "IN",
+    "KY",
+    "MI",
+    "MN",
+    "ND",
+    "TN",
+    "WI"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.oldnational.com/smallbizoffer",
+    "read": "2026-12-05"
+   },
+   "notes": "$800 tier: $20,000 kept on days 31 to 90. Not for anyone who closed an Old National business account or got a bonus in the last 36 months. In branch."
+  },
+  {
+   "id": "doc_first_merchants_business_20261205",
+   "institution": "First Merchants",
+   "business": true,
+   "bonus": 750,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 7,
+   "minBalance": 5000,
+   "minBalDays": 180,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Basic Business Checking opened 3/1/26-12/31/26; ask an FMB banker to enroll you in the offer; $15,000+ new deposits within 7 calendar days ($300 tier: $5,000-$14,999.99). $5,000 average monthly balance or $20 monthly fee. Closing within 6 months costs the bonus plus $50.",
+   "bonusTiming": "In the sixth month after opening",
+   "fee": {
+    "monthly": 20,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "kind": "average",
+      "amount": 5000
+     }
+    ],
+    "earlyCloseFee": 50,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "bank": "https://www.firstmerchants.com/switch-mibus",
+    "read": "2026-12-05"
+   },
+   "notes": "The page is aimed at Michigan, but its form lists Indiana and its terms set no state limit. Ask a banker before relying on it."
+  },
+  {
+   "id": "doc_axos_business_20261205",
+   "institution": "Axos",
+   "business": true,
+   "bonus": 200,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 150,
+   "minBalance": 3000,
+   "minBalDays": 120,
+   "keepOpenDays": 180,
+   "additionalRequirements": "Basic Business Checking with code START200, applied for by 1/31/2027. Only businesses formed less than a year before applying, never an Axos small business account holder. $50 for each of any 4 of the first 5 statement cycles with a $3,000+ average daily balance (max $200). Fund within 60 days.",
+   "bonusTiming": "Within 10 business days after each qualifying cycle",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 200,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "once",
+   "churnable": false,
+   "expires": "2027-01-31",
+   "source": {
+    "bank": "https://www.axosbank.com/pages/basic-business-checking",
+    "read": "2026-12-05"
+   },
+   "notes": "Only for a business formed less than a year before applying. Another code, NEW400, pays $400 at a $50,000 average balance."
+  },
+  {
+   "id": "doc_us_bank_business_savings_20261205",
+   "institution": "U.S. Bank",
+   "business": true,
+   "bonus": 300,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 30,
+   "minBalance": 15000,
+   "minBalDays": 30,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Basic Business Savings with code Q4SAV26 opened 9/28/26-1/13/27: deposit $15,000+ new money (from outside U.S. Bank) within 30 days and keep a $15,000 daily balance through day 60. One bonus per business.",
+   "avoidFees": "$500 daily balance",
+   "bonusTiming": "Within 30 days after the month-end requirements are met",
+   "fee": {
+    "monthly": 5,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-05",
+   "churnable": false,
+   "expires": "2027-01-13",
+   "source": {
+    "bank": "https://www.usbank.com/business-banking/business-bank-accounts/business-savings/basic-business-savings-account.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Limit of one bonus per business."
+    }
+   },
+   "notes": "A savings bonus, separate from U.S. Bank's business checking offer. The money has to come from outside U.S. Bank."
+  },
+  {
+   "id": "doc_republic_business_20261205",
+   "institution": "Republic Bank",
+   "business": true,
+   "bonus": 400,
+   "directDepositTotal": 300,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New business checking with promo code ADV: at least 3 ACH credits and 10 point-of-sale transactions within 90 days. No existing Republic business checking relationship (owner, joint or signer).",
+   "bonusTiming": "Once all activities are done",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 0,
+   "churnable": false,
+   "states": [
+    "FL",
+    "IN",
+    "KY",
+    "OH",
+    "TN"
+   ],
+   "expires": "2026-12-31",
+   "source": {
+    "bank": "https://www.republicbank.com/start-here/",
+    "read": "2026-12-05",
+    "quotes": {
+     "directDepositTotal": "(3) or more ACH credits (direct deposits)",
+     "reopenRule": "applicants opening a business checking account cannot have any existing business checking account relationship"
+    }
+   },
+   "notes": "The page gives no amount for each ACH credit. Earlier fine print said at least $100, so three of $100 are listed. It doesn't state the business bonus plainly; CreditDonkey lists $400."
+  },
+  {
+   "id": "doc_cibm_business_20261205",
+   "institution": "CIBM Bank",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "daysToCompleteReq": 60,
+   "minBalance": 10000,
+   "minBalDays": 90,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New Basic Business Account: reach $10,000 in the opening month or the next one, then keep $10,000 in each of the three following months ($300 tier: $5,000).",
+   "fee": {
+    "monthly": 7.5,
+    "graceMonths": 0,
+    "avoid": [
+     {
+      "type": "balance",
+      "amount": 500,
+      "kind": "daily"
+     }
+    ],
+    "earlyCloseFee": 25,
+    "earlyCloseDays": 180
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "closed",
+   "reopenChecked": "2026-12-05",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "IN",
+    "IL",
+    "WI"
+   ],
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.creditdonkey.com/promotions/cibm-bank/?offer=145687",
+    "bank": "https://www.cibmbank.com/basicbusiness.html",
+    "read": "2026-12-05",
+    "quotes": {
+     "reopenRule": "Offer not available for existing CIBM Bank business checking account holders … those who have closed a CIBM Bank business checking account within the past 12 months"
+    }
+   },
+   "notes": "CIBM's own offer page is gone and its business checking page shows no bonus. Only CreditDonkey lists it. $25 for closing within 6 months, from an earlier version."
+  },
+  {
+   "id": "doc_onepay_20261205",
+   "institution": "OnePay",
+   "bonus": 50,
+   "directDepositTotal": 500,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 45,
+   "keepOpenDays": 0,
+   "additionalRequirements": "Open through an existing OnePay customer's referral link (other ways in don't count). Direct deposits of $500+ in one calendar month within 45 days of opening. New to OnePay only.",
+   "bonusTiming": "Within 5 days of meeting the requirement, paid as OnePay points you redeem as a deposit",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": [],
+    "earlyCloseFee": 0,
+    "earlyCloseDays": 0
+   },
+   "reopenRule": "once",
+   "churnable": false,
+   "expires": "2027-01-05",
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/one-finance-review-get-up-to-3-apy-with-direct-deposits-25-signup-offer",
+    "bank": "https://static.one.app/terms-and-conditions/t/a574fffd/OnePayReferAFriendFullTerms12126.html",
+    "read": "2026-12-05"
+   },
+   "notes": "Needs a referral link from a current OnePay customer. The person referring gets $200."
+  },
+  {
+   "id": "doc_commerce_bank_20261212",
+   "institution": "Commerce Bank",
+   "bonus": 1000,
+   "directDepositTotal": 20000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 2,
+   "keepOpenDays": 0,
+   "additionalRequirements": "New personal checking (Commerce Free, CommerceRelationship or CommerceInterest) opened by 1/5/27 with the promo code on the bank's page; direct deposits totaling $10,000+ a month for 2+ consecutive months by 4/5/27. Zelle and person-to-person payments don't count. Not for anyone with a Commerce checking account or bonus in the past 12 months; one per household. Doctor of Credit lists MO, KS, IL, OK and CO only.",
+   "avoidFees": "Commerce Free has no monthly fee (Doctor of Credit)",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenRule": "wait",
+   "reopenFrom": "paid",
+   "reopenChecked": "2026-12-12",
+   "monthsTillReopen": 12,
+   "churnable": true,
+   "states": [
+    "MO",
+    "KS",
+    "IL",
+    "OK",
+    "CO"
+   ],
+   "expires": "2027-01-05",
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-1000-checking-bonus/",
+    "bank": "https://www.commercebank.com/personal/2026/W5/1000checking",
+    "read": "2026-12-12",
+    "quotes": {
+     "bonus": "Get a $1,000 bonus",
+     "expires": "Hurry! Offer ends January 5, 2027.",
+     "directDepositTotal": "Set up direct deposits, totaling $10,000+ per month for 2+ consecutive months by April 5, 2027."
+    }
+   },
+   "notes": "The states and fine print are from Doctor of Credit. The bank's page confirms the bonus, the deposits and the dates. Use the promo code on the bank's page."
+  },
+  {
+   "id": "doc_transcend_credit_union_20261212",
+   "institution": "Transcend Credit Union",
+   "daysToCompleteReq": 90,
+   "keepOpenDays": 180,
+   "additionalRequirements": "New member checking (GoGreen, Rate Rewards, Benefits, Classic, Prestige or Anew); $5 in a savings share for membership; keep open 180 days. Membership: live, work, worship, attend school or volunteer in listed Kentucky counties.",
+   "avoidFees": "No monthly fee with e-statements (Doctor of Credit)",
+   "bonusTiming": "Within 90 days of membership opening, to the savings account (Doctor of Credit)",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenChecked": "2026-12-12",
+   "churnable": false,
+   "states": [
+    "KY"
+   ],
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/ky-only-transcend-credit-union-200-checking-bonus/",
+    "read": "2026-12-12"
+   },
+   "notes": "Terms unconfirmed. Doctor of Credit's title says $250 but its fine print conflicts, and the credit union's own offer page wasn't found. Membership is by Kentucky counties."
+  },
+  {
+   "id": "doc_airwallex_20261212",
+   "institution": "Airwallex",
+   "business": true,
+   "bonus": 300,
+   "directDepositTotal": 0,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 30,
+   "minBalance": 200,
+   "minBalDays": 30,
+   "additionalRequirements": "Business account opened through Finder's link (paid by Finder as a $300 digital Visa gift card). Pass identity check by 1/8/27; deposit $1,000+ total within 30 days of approval; keep $200+ for 30 consecutive days; keep the account open and in good standing until 4/30/27. Needs a business email address (not Gmail or Yahoo), a US-registered business, and the same email on Finder and Airwallex. New Airwallex customers only; one per business and per Finder member. Airwallex adds its own $100 credit for a currency conversion and an eligible transaction, under terms I didn't read.",
+   "bonusTiming": "Finder checks eligibility 3/31/27 and issues rewards by 4/30/27",
+   "fee": {
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-12",
+   "churnable": false,
+   "expires": "2027-01-08",
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/airwallex-sign-up-get-250-via-shopback-after-first-transaction-global-business-banking-platform/",
+    "bank": "https://www.finder.com/banking/finder-x-airwallex-reward-offer",
+    "read": "2026-12-12"
+   },
+   "notes": "Paid by Finder, not Airwallex. Finder's page says $300 in its terms but $400 on a button. Airwallex is a business payments account that keeps funds at partner banks."
+  },
+  {
+   "id": "doc_penfed_20261219",
+   "institution": "PenFed",
+   "bonus": 400,
+   "directDepositTotal": 2000,
+   "nbDeposits": 1,
+   "daysToCompleteReq": 90,
+   "additionalRequirements": "In branch only: open a new PenFed Checking account at a PenFed Financial Center by 12/31/26 (11:59 p.m. ET); recurring ACH direct deposits (payroll, pension, military pay or government benefits) totaling $2,000+ within 90 days of opening. Account must be open, in good standing and positive at payout. 18+; one bonus package per member; business, trust and fiduciary accounts excluded. PenFed membership is open nationwide.",
+   "bonusTiming": "Credited within 60 days after 3/31/27 (Doctor of Credit's reading of the terms)",
+   "fee": {
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-19",
+   "churnable": false,
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/in-branch-only-penfed-credit-union-400-checking-bonus/",
+    "read": "2026-12-19"
+   },
+   "notes": "There's no offer page online; terms are from Doctor of Credit. It's only at PenFed branches, so check for one near you first."
+  },
+  {
+   "id": "doc_compass_community_cu_20261219",
+   "institution": "Compass Community Credit Union",
+   "business": true,
+   "bonus": 500,
+   "directDepositTotal": 0,
+   "nbDeposits": 1,
+   "keepOpenDays": 91,
+   "additionalRequirements": "Business offer. Open a business savings ($5 deposit) and a business checking account with online banking and e-Statements; Compass matches the opening checking deposit up to $500 (open with $500 for the full bonus), paid on day 91 if all requirements are met. One offer per Tax ID or SSN. Membership: live, work or worship in Humboldt, Del Norte or Trinity County CA; Cal Poly Humboldt faculty, staff or students; family; or Forever Humboldt (Cal Poly Humboldt's community network, whose sign-up offers a Friend or Community Member option with no state limit).",
+   "bonusTiming": "Matched funds deposited on the 91st day after the account open date",
+   "fee": {
+    "avoid": []
+   },
+   "reopenRule": "once",
+   "reopenChecked": "2026-12-19",
+   "churnable": false,
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/ca-compass-community-credit-union-500-business-checking-bonus/",
+    "bank": "https://compassccu.org/promotion/new-business-account/",
+    "read": "2026-12-19",
+    "quotes": {
+     "bonus": "Compass will match your opening checking account deposit up to $500."
+    }
+   },
+   "notes": "A California credit union. Forever Humboldt may let anyone join, but Compass's page gives no details. It doesn't say whether the $500 has to stay until day 91."
+  },
+  {
+   "id": "doc_centra_20261226",
+   "institution": "Centra",
+   "bonus": 450,
+   "directDepositTotal": 3000,
+   "requiresMultipleDeposits": true,
+   "nbDeposits": 3,
+   "daysToCompleteReq": 120,
+   "additionalRequirements": "Promo code SWITCH450 at opening; Cashback Checking or High Interest Checking. ACH direct deposits (employer, pension or government) of $1,000+ each month for 3 consecutive 30-day months from opening; 30 debit card transactions (ATM withdrawals don't count); eStatements on all accounts. All within 120 days. Open by 12/31/26. One bonus per household (same address), and no Centra checking already in the household. Membership: live or work, or have immediate family who do, in the Indiana and Kentucky counties Centra lists.",
+   "avoidFees": "No monthly fee",
+   "bonusTiming": "Deposited to the Member Loyalty Account around the 5th of the month after the qualifying period (Doctor of Credit's reading of the terms)",
+   "fee": {
+    "monthly": 0,
+    "graceMonths": 0,
+    "avoid": []
+   },
+   "reopenChecked": "2026-12-26",
+   "churnable": false,
+   "states": [
+    "IN",
+    "KY"
+   ],
+   "expires": "2026-12-31",
+   "needsVerification": true,
+   "source": {
+    "doc": "https://www.doctorofcredit.com/in-ky-centra-credit-union-450-checking-bonus/",
+    "read": "2026-12-26"
+   },
+   "notes": "Centra has no public page for this code, so the terms are from Doctor of Credit. Centra may limit each household to one account bonus a year. The early closing fee is unknown."
+  }
+ ]
+}

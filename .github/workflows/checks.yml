@@ -1,0 +1,29 @@
+name: Checks
+
+# Anyone can open a pull request here, so this runs on GitHub's own machines
+# and can only read. Merging and publishing are in land.yml and publish.yml.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover tests -v
+      - name: Nothing on the list is lost
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          git fetch -q --depth=1 origin "$BASE"
+          git show FETCH_HEAD:deals.json > "$RUNNER_TEMP/old.json" || exit 0
+          python3 -I tools/check_deals.py deals.json --old "$RUNNER_TEMP/old.json"
