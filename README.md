@@ -11,3 +11,4 @@ Each deal links the bank's page and the date it was read. Deals marked `needsVer
 didn't settle; `notes` says what. Terms change, so read the bank's own page before you open anything. This isn't financial advice.
 
 The list holds facts about offers and nothing about people. `tools/check_deals.py` refuses any field it doesn't know.
+
