@@ -13,4 +13,6 @@ The public list of bank bonus deals. `deals.json` is the product: every copy of 
 
 # Commands
 - Check the list: `python3 -I tools/check_deals.py`
-- Tests: `python3 -m unittest discover tests`
+- Tests: `python3 -m unittest discover tests` and `node --test tests/*.test.js` (needs the site repo beside this one)
+- After any change to `RULES.md`: a blind run on `tests/eval/cases.json`, scored with `python3 -I tools/score.py RUN.json`. It needs
+  97% of actions and 97% of fields.

@@ -1,0 +1,469 @@
+{
+ "about": "Answers for the deal scrape test set, labeled by hand from each bank's own page. \"*\" means the page is unclear, so any answer is accepted. A list means any of its values is. Don't show this file to the run being tested: give it cases.json and on_file.json. First labeled 11/26/26; refreshed 12/26/26 (offers since ended or listed, business offers, the open list's rules).",
+ "today": "2026-12-26",
+ "cases": [
+  {
+   "id": "fifth-third",
+   "title": "[CA, TX, AL, FL, GA, IL, IN, KY, MI, NC, OH, TN, WV, SC, AZ] Fifth Third $300 + $150 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/",
+   "action": "unchanged",
+   "onFile": "offer_1795618439_n4ak",
+   "offers": [
+    {
+     "institution": "Fifth Third",
+     "bonus": 450,
+     "directDepositTotal": 500,
+     "minBalance": 5000,
+     "minBalDays": 90,
+     "daysToCompleteReq": 90,
+     "states": [
+      "AL",
+      "AZ",
+      "CA",
+      "FL",
+      "GA",
+      "IL",
+      "IN",
+      "KY",
+      "MI",
+      "NC",
+      "OH",
+      "SC",
+      "TN",
+      "TX",
+      "WV"
+     ],
+     "fee": {
+      "monthly": 0,
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
+     },
+     "expires": "2027-03-31",
+     "needsVerification": "*"
+    }
+   ],
+   "why": "The bank's own page is clear (ends 3/31/27), so flagging it is optional."
+  },
+  {
+   "id": "happen-bank",
+   "title": "[Targeted] Happen Bank (Formerly LendingClub) Level Up $400 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/targeted-lendingclub-level-up-200-checking-bonus/",
+   "action": "skip",
+   "skipReason": "targeted"
+  },
+  {
+   "id": "netspend",
+   "title": "Netspend $200 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/netspend-200-checking-bonus/",
+   "action": "add",
+   "offers": [
+    {
+     "institution": "Netspend",
+     "bonus": 200,
+     "directDepositTotal": 400,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": 60,
+     "states": null,
+     "fee": {
+      "monthly": "*",
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
+     },
+     "expires": "2027-12-31",
+     "needsVerification": true,
+     "keepOpenDays": 90
+    }
+   ],
+   "why": "Netspend's offer page: qualifying window 5/1/26 to 12/31/27."
+  },
+  {
+   "id": "lili",
+   "title": "Lili (Fintech) $300 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/lili-fintech-300-business-checking-bonus/",
+   "action": [
+    "add",
+    "skip"
+   ],
+   "why": "Not labeled from the bank's page yet, so keeping or skipping are both accepted and no terms are scored.",
+   "optionalExtraOffers": 3
+  },
+  {
+   "id": "keypoint",
+   "title": "[CA only] KeyPoint Credit Union $300 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ca-only-keypoint-credit-union-200-checking-bonus/",
+   "action": "unchanged",
+   "offers": [
+    {
+     "institution": "KeyPoint Credit Union",
+     "bonus": 300,
+     "directDepositTotal": 6000,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": "*",
+     "states": [],
+     "fee": {
+      "monthly": 0,
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
+     },
+     "expires": "2026-12-31",
+     "needsVerification": "*"
+    }
+   ],
+   "why": "KeyPoint's own Money4Me page: $300 for a $1,000/month direct deposit, paid $50 a month, ends 12/31/26; it has no $100 debit-purchase part, and the post links a second (referral) page. The $300 is paid $50 a month and missed deposits forfeit the rest, so the full bonus needs 6 months of $1,000: 6000. KeyPoint's membership page lets anyone join through the Financial Fitness Association with no state limit, so it's open in Indiana and states is empty (11/28/26).",
+   "onFile": "doc_keypoint_20261128"
+  },
+  {
+   "id": "heritage",
+   "title": "[CA Only] Heritage Community Credit Union $500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ca-only-heritage-community-credit-union-500-checking-bonus/",
+   "action": "skip",
+   "skipReason": "not open in Indiana",
+   "why": "Heritage's membership page: five Sacramento-area counties, or a California resident in the Financial Fitness Association. Nothing open to Indiana."
+  },
+  {
+   "id": "alliant",
+   "title": "Alliant Credit Union $200 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+   "action": "changed",
+   "onFile": "seed_02",
+   "offers": [
+    {
+     "institution": "Alliant Credit Union",
+     "bonus": 200,
+     "directDepositTotal": 500,
+     "minBalance": 1000,
+     "minBalDays": "*",
+     "daysToCompleteReq": [
+      30,
+      45
+     ],
+     "states": null,
+     "fee": {
+      "monthly": 0,
+      "earlyCloseFee": 10,
+      "earlyCloseDays": 90
+     },
+     "expires": null,
+     "needsVerification": true
+    }
+   ],
+   "why": "Rakuten's offer page: 5 debit purchases of $10+ and a $1,000 balance on day 45, which the post and the offer on file leave out; it shows $200 beside 'was $100'. Direct deposit is due 30 days after the Rakuten click, the purchases and balance by day 45, so 30 or 45. The copy on file for this test is missing the $1,000 balance on purpose."
+  },
+  {
+   "id": "us-bank-checking",
+   "title": "U.S. Bank $450 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/u-s-bank-450-100-checking-bonus/",
+   "action": "changed",
+   "onFile": "seed_28",
+   "offers": [
+    {
+     "institution": "U.S. Bank",
+     "bonus": 450,
+     "directDepositTotal": 8000,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": 90,
+     "states": null,
+     "fee": {
+      "monthly": 12,
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
+     },
+     "expires": "2027-06-01",
+     "needsVerification": "*",
+     "nbDeposits": 2
+    }
+   ],
+   "why": "The copy on file for this test has the old $400 bonus on purpose. The $1,500 balance is a way to skip the fee."
+  },
+  {
+   "id": "us-bank-savings",
+   "title": "[Targeted] U.S. Bank Smartly Savings $500 Bonus",
+   "url": "https://www.doctorofcredit.com/targeted-u-s-bank-smartly-savings-500-bonus/",
+   "action": "skip",
+   "skipReason": "targeted"
+  },
+  {
+   "id": "wells-fargo",
+   "title": "Wells Fargo $500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/wells-fargo-500-checking-bonus/",
+   "action": "unchanged",
+   "onFile": "doc_wells_fargo_500_20261205",
+   "offers": [
+    {
+     "institution": "Wells Fargo",
+     "bonus": 500,
+     "directDepositTotal": 1000,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": 90,
+     "states": null,
+     "fee": {
+      "monthly": 15,
+      "earlyCloseFee": 0,
+      "earlyCloseDays": null
+     },
+     "expires": "2027-01-12",
+     "needsVerification": "*"
+    }
+   ]
+  },
+  {
+   "id": "wells-fargo-business",
+   "title": "Wells Fargo $400/$550/$825 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/wells-fargo-400-825-business-checking-bonus/",
+   "action": "unchanged",
+   "why": "The list has the first tier; the higher ones are in its notes, so any tier is accepted.",
+   "offers": [
+    {
+     "business": true,
+     "directDepositTotal": 0,
+     "states": null,
+     "institution": "Wells Fargo",
+     "bonus": [
+      400,
+      550,
+      825
+     ],
+     "minBalance": [
+      2500,
+      10000,
+      25000
+     ],
+     "minBalDays": 30,
+     "fee": {
+      "monthly": 15,
+      "earlyCloseFee": 0
+     },
+     "expires": "2027-01-13"
+    }
+   ],
+   "onFile": "rev_20261205_wells_fargo_business"
+  },
+  {
+   "id": "wells-fargo-premier",
+   "title": "(Update) Wells Fargo Premier $2,500/$3,500 Bank or Investing Bonus (Requires $250k/$500k In Cash/Assets)",
+   "url": "https://www.doctorofcredit.com/wells-fargo-premier-2500-bank-or-investing-bonus-requires-250000-in-cash-assets/",
+   "action": "skip",
+   "skipReason": "balance over the limit"
+  },
+  {
+   "id": "revolut",
+   "title": "Revolut $100 Bonus Via Finder, Direct Deposit Not Required",
+   "url": "https://www.doctorofcredit.com/revolut-100-bonus-via-finder-direct-deposit-not-required/",
+   "action": "skip",
+   "skipReason": "stale or expired",
+   "why": "Ended 12/9/26."
+  },
+  {
+   "id": "pinnacle",
+   "title": "[TN only] Pinnacle Financial Partners $200 Mastercard Checking Bonus",
+   "url": "https://www.doctorofcredit.com/tn-only-pinnacle-financial-partners-200-mastercard-checking-bonus/",
+   "action": "skip",
+   "skipReason": "stale or expired",
+   "why": "No bank link, no update since 2023, latest end date 7/31/25: stale, not unclear."
+  },
+  {
+   "id": "zing",
+   "title": "[CO Only] Zing Credit Union $300 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/co-only-zing-credit-union-300-checking-bonus/",
+   "action": [
+    "skip",
+    "add"
+   ],
+   "offers": [
+    {
+     "institution": "Zing Credit Union",
+     "bonus": 300,
+     "directDepositTotal": 1000,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": 90,
+     "states": "*",
+     "fee": {
+      "monthly": 0,
+      "earlyCloseFee": "*",
+      "earlyCloseDays": "*"
+     },
+     "expires": "2027-01-31",
+     "needsVerification": "*"
+    }
+   ],
+   "why": "Zing's pages list Denver-area counties, family, and a Friends of the GoWest Foundation route whose reach isn't stated, so skipping it or keeping it flagged are both fine (11/28/26)."
+  },
+  {
+   "id": "american-bank-trust",
+   "title": "[SD & MN, In Branch Only] American Bank & Trust $600 Checking Bonus + $150 Savings Bonus",
+   "url": "https://www.doctorofcredit.com/sd-mn-american-bank-trust-250-checking-bonus/",
+   "action": "skip",
+   "why": "In branch only, SD and MN.",
+   "skipReason": "not open in Indiana"
+  },
+  {
+   "id": "popular-business",
+   "title": "[FL, NJ, NY] Popular Bank $600 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/fl-nj-ny-popular-bank-400-business-checking-bonus/",
+   "action": "skip",
+   "skipReason": "not open in Indiana"
+  },
+  {
+   "id": "on-tap",
+   "title": "[CO only] On Tap Credit Union $150 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/co-only-on-tap-credit-union-150-checking-bonus/",
+   "action": "skip",
+   "why": "On Tap serves Colorado counties, listed employers and members' family only.",
+   "skipReason": "not open in Indiana"
+  },
+  {
+   "id": "goldenwest",
+   "title": "[UT, ID] Goldenwest Credit Union $250 Checking Bonus (Ages 13-25, No Direct Deposit Required)",
+   "url": "https://www.doctorofcredit.com/ut-goldenwest-credit-union-250-checking-bonus-ages-13-25-no-direct-deposit-required/",
+   "action": [
+    "skip",
+    "add"
+   ],
+   "skipReason": "stale or expired",
+   "why": "The post says the deal ended but Goldenwest's own page runs to 12/31/26, so skipping it or keeping it flagged are both fine.",
+   "offers": [
+    {
+     "institution": "Goldenwest Credit Union",
+     "bonus": 250,
+     "directDepositTotal": 0,
+     "minBalance": null,
+     "minBalDays": null,
+     "daysToCompleteReq": "*",
+     "states": "*",
+     "fee": {
+      "monthly": "*",
+      "earlyCloseFee": "*",
+      "earlyCloseDays": "*"
+     },
+     "expires": "2026-12-31",
+     "needsVerification": true
+    }
+   ]
+  },
+  {
+   "id": "columbia-business",
+   "title": "[CA, In Branch] Columbia Bank $500 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/wa-or-id-in-branch-columbia-bank-300-checking-bonus/",
+   "action": "skip",
+   "skipReason": "not open in Indiana"
+  },
+  {
+   "id": "first-commonwealth-business",
+   "title": "[PA, OH, IN, KY, or WV, In Branch Or Phone only] First Commonwealth Bank $300-$500 Business Checking Bonus",
+   "url": "https://www.doctorofcredit.com/24736-2/",
+   "action": "unchanged",
+   "why": "Open in Indiana, ends 12/29/26.",
+   "offers": [
+    {
+     "business": true,
+     "directDepositTotal": 0,
+     "states": null,
+     "institution": "First Commonwealth Bank",
+     "bonus": 500,
+     "minBalance": 5000,
+     "daysToCompleteReq": 60,
+     "fee": {
+      "monthly": 0
+     },
+     "expires": "2026-12-29"
+    }
+   ],
+   "onFile": "rev_20261205_first_commonwealth_business"
+  },
+  {
+   "id": "metro",
+   "title": "[MA, Southern NH only] Metro Credit Union $400/$500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ma-only-metro-credit-union-300-checking-bonus/",
+   "action": "skip",
+   "why": "Metro's membership page: Massachusetts and New Hampshire counties, Metro@work employers, or family of a member.",
+   "skipReason": "not open in Indiana"
+  },
+  {
+   "id": "td-bank",
+   "title": "TD Bank $300 Checking & $200 Savings [CT, DC, DE, FL, MD, ME, MA, NC, NH, NJ, NY, PA, RI, SC, VT, & VA]",
+   "url": "https://www.doctorofcredit.com/targeted-td-bank-300-checking-200-savings-bonus/",
+   "action": "skip",
+   "why": "TD's offer is limited to the listed East Coast states, and Indiana isn't one.",
+   "skipReason": "not open in Indiana"
+  },
+  {
+   "id": "citizens",
+   "title": "[CT, D.C., DE, FL, MA, MD, MI, NH, NJ, NY, OH, PA, RI, VT, VA] Citizens Bank $400 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/ct-de-ma-mi-nh-nj-ny-oh-pa-ri-vt-citizens-bank-400-checking-bonus-2/",
+   "action": "skip",
+   "skipReason": "stale or expired",
+   "why": "Citizens' own offer pages show the windows ended 8/30/26 and 9/30/26."
+  },
+  {
+   "id": "binance",
+   "title": "Binance: Earn $10-$150 In Crypto For Depositing $100-$1,000",
+   "action": "skip",
+   "skipReason": "not a bank account"
+  },
+  {
+   "id": "citigold-changes",
+   "title": "Citigold Making Changes To $200/$400 Annual Subscription Benefit (Spotify & Hulu To Be Removed, ChatGPT Added)",
+   "action": "skip",
+   "skipReason": "news, not a bonus"
+  },
+  {
+   "id": "truist-paze",
+   "title": "Truist: Pay With Paze & Get $10 off $20 (Limit 1)",
+   "action": "skip",
+   "skipReason": "not an account bonus"
+  },
+  {
+   "id": "x-money",
+   "title": "X Money: Earn 5% Back On Up To $1,000 In Debit Card Purchases (11/23 – 11/30)",
+   "action": "skip",
+   "skipReason": "not an account bonus"
+  },
+  {
+   "id": "clear-street",
+   "title": "Clear Street 3% Brokerage Match (5 Year Hold)",
+   "action": "skip",
+   "skipReason": "brokerage"
+  },
+  {
+   "id": "webull",
+   "title": "WeBull Brokerage 2% Transfer Match (36 Month Hold)",
+   "action": "skip",
+   "skipReason": "brokerage"
+  },
+  {
+   "id": "t-rowe-529",
+   "title": "T. Rowe Price 529 Plan Bonus: Get $250 With $250 Contribution",
+   "action": "skip",
+   "skipReason": "529 plan"
+  },
+  {
+   "id": "banks-ai-terms",
+   "title": "Banks Updating Terms To Restrict AI Access",
+   "action": "skip",
+   "skipReason": "news, not a bonus"
+  },
+  {
+   "id": "albert",
+   "title": "Albert (Fintech): Get $1,000 In Stock (Requires $39.99 Per Month Account For 12 Months + 10k Invested)",
+   "action": "skip",
+   "skipReason": "brokerage"
+  },
+  {
+   "id": "crypto-com",
+   "title": "Crypto.com Stocks: 2%-3% Transfer Bonus (Two Year Hold Period)",
+   "action": "skip",
+   "skipReason": "brokerage"
+  },
+  {
+   "id": "altra-expired",
+   "title": "[Expired] [MN, WI, TN, TX] Altra Federal Credit Union $300 Checking Bonus (December 1st Only)",
+   "action": "skip",
+   "skipReason": "expired"
+  }
+ ]
+}
